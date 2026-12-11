@@ -1,96 +1,96 @@
 {
-  "last_updated": "2026-12-10T09:13:15+00:00",
+  "last_updated": "2026-12-11T10:47:43+00:00",
   "data_available": true,
   "wti": [
     {
       "ticker": "CLF27.NYM",
       "expiry": "2027-01",
       "label": "Jan 2027",
-      "price": 81.64
+      "price": 77.67
     },
     {
       "ticker": "CLG27.NYM",
       "expiry": "2027-02",
       "label": "Feb 2027",
-      "price": 80.83
+      "price": 77.07
     },
     {
       "ticker": "CLH27.NYM",
       "expiry": "2027-03",
       "label": "Mar 2027",
-      "price": 79.94
+      "price": 76.41
     },
     {
       "ticker": "CLJ27.NYM",
       "expiry": "2027-04",
       "label": "Apr 2027",
-      "price": 79.13
+      "price": 75.68
     },
     {
       "ticker": "CLK27.NYM",
       "expiry": "2027-05",
       "label": "May 2027",
-      "price": 78.14
+      "price": 74.93
     },
     {
       "ticker": "CLM27.NYM",
       "expiry": "2027-06",
       "label": "Jun 2027",
-      "price": 77.24
+      "price": 74.18
     },
     {
       "ticker": "CLN27.NYM",
       "expiry": "2027-07",
       "label": "Jul 2027",
-      "price": 76.29
+      "price": 73.38
     },
     {
       "ticker": "CLQ27.NYM",
       "expiry": "2027-08",
       "label": "Aug 2027",
-      "price": 75.26
+      "price": 72.65
     },
     {
       "ticker": "CLU27.NYM",
       "expiry": "2027-09",
       "label": "Sep 2027",
-      "price": 74.47
+      "price": 71.7
     },
     {
       "ticker": "CLV27.NYM",
       "expiry": "2027-10",
       "label": "Oct 2027",
-      "price": 73.51
+      "price": 71.26
     },
     {
       "ticker": "CLX27.NYM",
       "expiry": "2027-11",
       "label": "Nov 2027",
-      "price": 72.62
+      "price": 70.37
     },
     {
       "ticker": "CLZ27.NYM",
       "expiry": "2027-12",
       "label": "Dec 2027",
-      "price": 71.69
+      "price": 69.52
     },
     {
       "ticker": "CLF28.NYM",
       "expiry": "2028-01",
       "label": "Jan 2028",
-      "price": 70.9
+      "price": 71.53
     },
     {
       "ticker": "CLG28.NYM",
       "expiry": "2028-02",
       "label": "Feb 2028",
-      "price": 70.43
+      "price": 70.85
     },
     {
       "ticker": "CLH28.NYM",
       "expiry": "2028-03",
       "label": "Mar 2028",
-      "price": 70.1
+      "price": 70.3
     },
     {
       "ticker": "CLJ28.NYM",
@@ -108,7 +108,7 @@
       "ticker": "CLM28.NYM",
       "expiry": "2028-06",
       "label": "Jun 2028",
-      "price": 68.73
+      "price": 67.32
     }
   ],
   "brent": [
@@ -123,31 +123,31 @@
       "ticker": "BZG27.NYM",
       "expiry": "2027-02",
       "label": "Feb 2027",
-      "price": 89.42
+      "price": 85.62
     },
     {
       "ticker": "BZH27.NYM",
       "expiry": "2027-03",
       "label": "Mar 2027",
-      "price": 87.44
+      "price": 83.78
     },
     {
       "ticker": "BZJ27.NYM",
       "expiry": "2027-04",
       "label": "Apr 2027",
-      "price": 85.77
+      "price": 82.31
     },
     {
       "ticker": "BZK27.NYM",
       "expiry": "2027-05",
       "label": "May 2027",
-      "price": 84.8
+      "price": 85.29
     },
     {
       "ticker": "BZM27.NYM",
       "expiry": "2027-06",
       "label": "Jun 2027",
-      "price": 83.55
+      "price": 80.57
     },
     {
       "ticker": "BZN27.NYM",
@@ -159,7 +159,7 @@
       "ticker": "BZQ27.NYM",
       "expiry": "2027-08",
       "label": "Aug 2027",
-      "price": 81.34
+      "price": 79.48
     },
     {
       "ticker": "BZU27.NYM",
@@ -183,7 +183,7 @@
       "ticker": "BZZ27.NYM",
       "expiry": "2027-12",
       "label": "Dec 2027",
-      "price": 76.88
+      "price": 74.59
     },
     {
       "ticker": "BZF28.NYM",
@@ -207,104 +207,104 @@
       "ticker": "(interpolated)",
       "expiry": "2028-04",
       "label": "Apr 2028",
-      "price": 74.58,
+      "price": 74.14,
       "interpolated": true
     },
     {
       "ticker": "(interpolated)",
       "expiry": "2028-05",
       "label": "May 2028",
-      "price": 74.09,
+      "price": 73.2,
       "interpolated": true
     },
     {
       "ticker": "BZM28.NYM",
       "expiry": "2028-06",
       "label": "Jun 2028",
-      "price": 73.59
+      "price": 72.26
     }
   ],
   "crack_spreads": {
     "by_month": [
       {
         "expiry": "2027-01",
-        "rbob_price": 2.4681,
-        "crack_spread": 0.5243
+        "rbob_price": 2.3995,
+        "crack_spread": 0.5502
       },
       {
         "expiry": "2027-02",
-        "rbob_price": 2.4682,
-        "crack_spread": 0.5437
+        "rbob_price": 2.3994,
+        "crack_spread": 0.5644
       },
       {
         "expiry": "2027-03",
-        "rbob_price": 2.4807,
-        "crack_spread": 0.5774
+        "rbob_price": 2.4118,
+        "crack_spread": 0.5925
       },
       {
         "expiry": "2027-04",
-        "rbob_price": 2.6907,
-        "crack_spread": 0.8067
+        "rbob_price": 2.6218,
+        "crack_spread": 0.8199
       },
       {
         "expiry": "2027-05",
-        "rbob_price": 2.6811,
-        "crack_spread": 0.8206
+        "rbob_price": 2.6116,
+        "crack_spread": 0.8276
       },
       {
         "expiry": "2027-06",
-        "rbob_price": 2.6511,
-        "crack_spread": 0.8121
+        "rbob_price": 2.5872,
+        "crack_spread": 0.821
       },
       {
         "expiry": "2027-07",
-        "rbob_price": 2.61,
-        "crack_spread": 0.7936
+        "rbob_price": 2.5479,
+        "crack_spread": 0.8008
       },
       {
         "expiry": "2027-08",
-        "rbob_price": 2.5637,
-        "crack_spread": 0.7718
+        "rbob_price": 2.4953,
+        "crack_spread": 0.7655
       },
       {
         "expiry": "2027-09",
-        "rbob_price": 2.5024,
-        "crack_spread": 0.7293
+        "rbob_price": 2.4542,
+        "crack_spread": 0.7471
       },
       {
         "expiry": "2027-10",
-        "rbob_price": 2.3081,
-        "crack_spread": 0.5579
+        "rbob_price": 2.3183,
+        "crack_spread": 0.6216
       },
       {
         "expiry": "2027-11",
-        "rbob_price": 2.25,
-        "crack_spread": 0.521
+        "rbob_price": 2.2587,
+        "crack_spread": 0.5832
       },
       {
         "expiry": "2027-12",
-        "rbob_price": 2.1968,
-        "crack_spread": 0.4899
+        "rbob_price": 2.1389,
+        "crack_spread": 0.4837
       },
       {
         "expiry": "2028-01",
-        "rbob_price": 2.192,
-        "crack_spread": 0.5039
+        "rbob_price": 2.185,
+        "crack_spread": 0.4819
       },
       {
         "expiry": "2028-02",
         "rbob_price": 2.1707,
-        "crack_spread": 0.4938
+        "crack_spread": 0.4838
       },
       {
         "expiry": "2028-03",
-        "rbob_price": 2.1818,
-        "crack_spread": 0.5128
+        "rbob_price": 2.182,
+        "crack_spread": 0.5082
       },
       {
         "expiry": "2028-04",
-        "rbob_price": 2.3795,
-        "crack_spread": 0.7281
+        "rbob_price": 2.379,
+        "crack_spread": 0.7276
       },
       {
         "expiry": "2028-05",
@@ -314,10 +314,10 @@
       {
         "expiry": "2028-06",
         "rbob_price": 2.3192,
-        "crack_spread": 0.6828
+        "crack_spread": 0.7163
       }
     ],
-    "average": 0.6603,
+    "average": 0.6728,
     "fallback": 0.43
   },
   "historical_brent": [
@@ -621,145 +621,6 @@
     }
   ],
   "snapshots": [
-    {
-      "date": "2026-04-30",
-      "wti": [
-        {
-          "expiry": "2026-05",
-          "price": 91.8
-        },
-        {
-          "expiry": "2026-06",
-          "price": 105.41
-        },
-        {
-          "expiry": "2026-07",
-          "price": 99.59
-        },
-        {
-          "expiry": "2026-08",
-          "price": 94.02
-        },
-        {
-          "expiry": "2026-09",
-          "price": 89.32
-        },
-        {
-          "expiry": "2026-10",
-          "price": 85.48
-        },
-        {
-          "expiry": "2026-11",
-          "price": 82.72
-        },
-        {
-          "expiry": "2026-12",
-          "price": 80.61
-        },
-        {
-          "expiry": "2027-01",
-          "price": 78.9
-        },
-        {
-          "expiry": "2027-02",
-          "price": 77.17
-        },
-        {
-          "expiry": "2027-03",
-          "price": 76.54
-        },
-        {
-          "expiry": "2027-04",
-          "price": 75.41
-        },
-        {
-          "expiry": "2027-05",
-          "price": 74.99
-        },
-        {
-          "expiry": "2027-06",
-          "price": 74.43
-        },
-        {
-          "expiry": "2027-07",
-          "price": 73.44
-        },
-        {
-          "expiry": "2027-08",
-          "price": 73.09
-        },
-        {
-          "expiry": "2027-09",
-          "price": 72.6
-        },
-        {
-          "expiry": "2027-10",
-          "price": 72.1
-        }
-      ],
-      "brent": [
-        {
-          "expiry": "2026-05",
-          "price": 118.45
-        },
-        {
-          "expiry": "2026-06",
-          "price": 113.94
-        },
-        {
-          "expiry": "2026-07",
-          "price": 111.23
-        },
-        {
-          "expiry": "2026-08",
-          "price": 104.16
-        },
-        {
-          "expiry": "2026-09",
-          "price": 97.93
-        },
-        {
-          "expiry": "2026-10",
-          "price": 92.85
-        },
-        {
-          "expiry": "2026-11",
-          "price": 89.67
-        },
-        {
-          "expiry": "2026-12",
-          "price": 88.27
-        },
-        {
-          "expiry": "2027-01",
-          "price": 85.6
-        },
-        {
-          "expiry": "2027-02",
-          "price": 85.25
-        },
-        {
-          "expiry": "2027-03",
-          "price": 82.17
-        },
-        {
-          "expiry": "2027-04",
-          "price": 81.04
-        },
-        {
-          "expiry": "2027-05",
-          "price": 81.45
-        },
-        {
-          "expiry": "2027-06",
-          "price": 80.48
-        },
-        {
-          "expiry": "2027-07",
-          "price": 77.9
-        }
-      ]
-    },
     {
       "date": "2026-05-01",
       "wti": [
@@ -23710,6 +23571,157 @@
         {
           "expiry": "2028-06",
           "price": 73.59
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "wti": [
+        {
+          "expiry": "2027-01",
+          "price": 77.67
+        },
+        {
+          "expiry": "2027-02",
+          "price": 77.07
+        },
+        {
+          "expiry": "2027-03",
+          "price": 76.41
+        },
+        {
+          "expiry": "2027-04",
+          "price": 75.68
+        },
+        {
+          "expiry": "2027-05",
+          "price": 74.93
+        },
+        {
+          "expiry": "2027-06",
+          "price": 74.18
+        },
+        {
+          "expiry": "2027-07",
+          "price": 73.38
+        },
+        {
+          "expiry": "2027-08",
+          "price": 72.65
+        },
+        {
+          "expiry": "2027-09",
+          "price": 71.7
+        },
+        {
+          "expiry": "2027-10",
+          "price": 71.26
+        },
+        {
+          "expiry": "2027-11",
+          "price": 70.37
+        },
+        {
+          "expiry": "2027-12",
+          "price": 69.52
+        },
+        {
+          "expiry": "2028-01",
+          "price": 71.53
+        },
+        {
+          "expiry": "2028-02",
+          "price": 70.85
+        },
+        {
+          "expiry": "2028-03",
+          "price": 70.3
+        },
+        {
+          "expiry": "2028-04",
+          "price": 69.36
+        },
+        {
+          "expiry": "2028-05",
+          "price": 68.54
+        },
+        {
+          "expiry": "2028-06",
+          "price": 67.32
+        }
+      ],
+      "brent": [
+        {
+          "expiry": "2027-01",
+          "price": 95.82
+        },
+        {
+          "expiry": "2027-02",
+          "price": 85.62
+        },
+        {
+          "expiry": "2027-03",
+          "price": 83.78
+        },
+        {
+          "expiry": "2027-04",
+          "price": 82.31
+        },
+        {
+          "expiry": "2027-05",
+          "price": 85.29
+        },
+        {
+          "expiry": "2027-06",
+          "price": 80.57
+        },
+        {
+          "expiry": "2027-07",
+          "price": 81.9
+        },
+        {
+          "expiry": "2027-08",
+          "price": 79.48
+        },
+        {
+          "expiry": "2027-09",
+          "price": 83.03
+        },
+        {
+          "expiry": "2027-10",
+          "price": 78.81
+        },
+        {
+          "expiry": "2027-11",
+          "price": 80.81
+        },
+        {
+          "expiry": "2027-12",
+          "price": 74.59
+        },
+        {
+          "expiry": "2028-01",
+          "price": 82.5
+        },
+        {
+          "expiry": "2028-02",
+          "price": 82.18
+        },
+        {
+          "expiry": "2028-03",
+          "price": 75.08
+        },
+        {
+          "expiry": "2028-04",
+          "price": 74.14
+        },
+        {
+          "expiry": "2028-05",
+          "price": 73.2
+        },
+        {
+          "expiry": "2028-06",
+          "price": 72.26
         }
       ]
     }
