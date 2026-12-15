@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T10:56:44+00:00",
-  "description": "How well did WTI futures predict realized spot prices, and how well were the uncertainty bands calibrated? Prediction = EIA nth-nearby futures (RCLC1-4). Realized = EIA RWTC WTI Cushing spot price. Naive benchmark = today's spot price used as forecast. Bands: VOL_UP=0.33, VOL_DOWN=0.33, MR_CAP=2.5y. pump_results: same horizons but prediction = WTI futures converted to pump price via lag-model steady state (alpha + total_passthrough_pos * brent_gal + seasonal); realized = EIA retail gasoline weekly. Cutoff 2012-01-01 avoids pre-shale-era tax-structure bias. Pump bands: crude vol applied to crude $/bbl, converted via PUMP_PASSTHROUGH=1.0737/42, then PUMP_RESIDUAL_GAL=0.37 $/gal added in quadrature for non-crude pump price variance (crack spreads, taxes, distribution).",
+  "generated": "2026-12-15T15:20:15+00:00",
+  "description": "How well did WTI futures predict realized spot prices, and how well were the uncertainty bands calibrated? Prediction = EIA nth-nearby futures (RCLC1-4). Realized = EIA RWTC WTI Cushing spot price. Naive benchmark = today's spot price used as forecast. Bands: VOL_UP=0.33, VOL_DOWN=0.33, MR_CAP=2.5y. pump_results: same horizons but prediction = WTI futures converted to pump price via lag-model steady state (alpha + total_passthrough_pos * brent_gal + seasonal); realized = EIA retail gasoline weekly. Cutoff 2012-01-01 avoids pre-shale-era tax-structure bias. Pump bands: crude vol applied to crude $/bbl, converted via PUMP_PASSTHROUGH=1.0733/42, then PUMP_RESIDUAL_GAL=0.37 $/gal added in quadrature for non-crude pump price variance (crack spreads, taxes, distribution).",
   "results": {
     "1m": {
       "label": "1 month",
@@ -9546,11 +9546,11 @@
       "date_start": "2012-01-02",
       "date_end": "2024-04-22",
       "bias": -0.03,
-      "mae": 0.2,
+      "mae": 0.19,
       "rmse": 0.26,
       "naive_rmse": 0.18,
       "r2": 0.84,
-      "hit_rate": 0.58,
+      "hit_rate": 0.59,
       "within_10pct": 0.78,
       "within_20pct": 0.96,
       "coverage_68": 0.9,
@@ -9562,8 +9562,8 @@
       "monthly": [
         {
           "month": "2012-01",
-          "error": -0.13,
-          "pct_error": -3.85,
+          "error": -0.12,
+          "pct_error": -3.7,
           "pred": 3.68,
           "realized": 3.55,
           "inside_68": 1.0,
@@ -9572,16 +9572,16 @@
         {
           "month": "2012-02",
           "error": 0.1,
-          "pct_error": 2.72,
-          "pred": 3.76,
+          "pct_error": 2.86,
+          "pred": 3.75,
           "realized": 3.85,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-03",
-          "error": 0.04,
-          "pct_error": 1.13,
+          "error": 0.05,
+          "pct_error": 1.27,
           "pred": 3.87,
           "realized": 3.92,
           "inside_68": 1.0,
@@ -9589,9 +9589,9 @@
         },
         {
           "month": "2012-04",
-          "error": -0.22,
-          "pct_error": -5.58,
-          "pred": 3.97,
+          "error": -0.21,
+          "pct_error": -5.41,
+          "pred": 3.96,
           "realized": 3.75,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9599,26 +9599,26 @@
         {
           "month": "2012-05",
           "error": -0.18,
-          "pct_error": -4.89,
-          "pred": 3.72,
+          "pct_error": -4.71,
+          "pred": 3.71,
           "realized": 3.54,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-06",
-          "error": 0.0,
-          "pct_error": 0.08,
-          "pred": 3.42,
+          "error": 0.01,
+          "pct_error": 0.27,
+          "pred": 3.41,
           "realized": 3.42,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-07",
-          "error": 0.13,
-          "pct_error": 3.81,
-          "pred": 3.55,
+          "error": 0.14,
+          "pct_error": 4.01,
+          "pred": 3.54,
           "realized": 3.68,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9626,7 +9626,7 @@
         {
           "month": "2012-08",
           "error": 0.13,
-          "pct_error": 3.39,
+          "pct_error": 3.58,
           "pred": 3.72,
           "realized": 3.85,
           "inside_68": 1.0,
@@ -9634,9 +9634,9 @@
         },
         {
           "month": "2012-09",
-          "error": 0.03,
-          "pct_error": 0.89,
-          "pred": 3.76,
+          "error": 0.04,
+          "pct_error": 1.06,
+          "pred": 3.75,
           "realized": 3.79,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9644,8 +9644,8 @@
         {
           "month": "2012-10",
           "error": 0.05,
-          "pct_error": 1.26,
-          "pred": 3.43,
+          "pct_error": 1.4,
+          "pred": 3.42,
           "realized": 3.48,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9653,7 +9653,7 @@
         {
           "month": "2012-11",
           "error": -0.05,
-          "pct_error": -1.48,
+          "pct_error": -1.33,
           "pred": 3.36,
           "realized": 3.31,
           "inside_68": 1.0,
@@ -9661,9 +9661,9 @@
         },
         {
           "month": "2012-12",
-          "error": -0.09,
-          "pct_error": -2.57,
-          "pred": 3.4,
+          "error": -0.08,
+          "pct_error": -2.42,
+          "pred": 3.39,
           "realized": 3.31,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9671,7 +9671,7 @@
         {
           "month": "2013-01",
           "error": 0.11,
-          "pct_error": 3.23,
+          "pct_error": 3.38,
           "pred": 3.56,
           "realized": 3.67,
           "inside_68": 1.0,
@@ -9679,8 +9679,8 @@
         },
         {
           "month": "2013-02",
-          "error": 0.13,
-          "pct_error": 3.56,
+          "error": 0.14,
+          "pct_error": 3.7,
           "pred": 3.58,
           "realized": 3.71,
           "inside_68": 1.0,
@@ -9689,17 +9689,17 @@
         {
           "month": "2013-03",
           "error": 0.08,
-          "pct_error": 2.01,
-          "pred": 3.51,
+          "pct_error": 2.15,
+          "pred": 3.5,
           "realized": 3.58,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-04",
-          "error": -0.09,
-          "pct_error": -2.36,
-          "pred": 3.68,
+          "error": -0.08,
+          "pct_error": -2.17,
+          "pred": 3.67,
           "realized": 3.6,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9707,8 +9707,8 @@
         {
           "month": "2013-05",
           "error": -0.13,
-          "pct_error": -3.7,
-          "pred": 3.76,
+          "pct_error": -3.51,
+          "pred": 3.75,
           "realized": 3.63,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9716,8 +9716,8 @@
         {
           "month": "2013-06",
           "error": -0.18,
-          "pct_error": -5.02,
-          "pred": 3.76,
+          "pct_error": -4.83,
+          "pred": 3.75,
           "realized": 3.58,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9725,26 +9725,26 @@
         {
           "month": "2013-07",
           "error": -0.38,
-          "pct_error": -10.58,
-          "pred": 3.97,
+          "pct_error": -10.39,
+          "pred": 3.96,
           "realized": 3.59,
-          "inside_68": 0.4,
+          "inside_68": 0.6,
           "inside_95": 1.0
         },
         {
           "month": "2013-08",
-          "error": -0.48,
-          "pct_error": -13.4,
-          "pred": 4.04,
+          "error": -0.47,
+          "pct_error": -13.21,
+          "pred": 4.03,
           "realized": 3.56,
           "inside_68": 0.25,
           "inside_95": 1.0
         },
         {
           "month": "2013-09",
-          "error": -0.67,
-          "pct_error": -18.83,
-          "pred": 4.03,
+          "error": -0.66,
+          "pct_error": -18.64,
+          "pred": 4.02,
           "realized": 3.36,
           "inside_68": 0.0,
           "inside_95": 1.0
@@ -9752,8 +9752,8 @@
         {
           "month": "2013-10",
           "error": -0.47,
-          "pct_error": -14.14,
-          "pred": 3.72,
+          "pct_error": -13.98,
+          "pred": 3.71,
           "realized": 3.24,
           "inside_68": 0.25,
           "inside_95": 1.0
@@ -9761,8 +9761,8 @@
         {
           "month": "2013-11",
           "error": -0.28,
-          "pct_error": -8.77,
-          "pred": 3.55,
+          "pct_error": -8.61,
+          "pred": 3.54,
           "realized": 3.26,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9770,8 +9770,8 @@
         {
           "month": "2013-12",
           "error": -0.31,
-          "pct_error": -9.49,
-          "pred": 3.63,
+          "pct_error": -9.33,
+          "pred": 3.62,
           "realized": 3.32,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9779,8 +9779,8 @@
         {
           "month": "2014-01",
           "error": -0.18,
-          "pct_error": -5.45,
-          "pred": 3.54,
+          "pct_error": -5.29,
+          "pred": 3.53,
           "realized": 3.36,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9788,7 +9788,7 @@
         {
           "month": "2014-02",
           "error": -0.17,
-          "pct_error": -5.07,
+          "pct_error": -4.91,
           "pred": 3.69,
           "realized": 3.52,
           "inside_68": 1.0,
@@ -9796,8 +9796,8 @@
         },
         {
           "month": "2014-03",
-          "error": -0.08,
-          "pct_error": -2.21,
+          "error": -0.07,
+          "pct_error": -2.07,
           "pred": 3.72,
           "realized": 3.64,
           "inside_68": 1.0,
@@ -9806,17 +9806,17 @@
         {
           "month": "2014-04",
           "error": -0.26,
-          "pct_error": -7.18,
-          "pred": 3.94,
+          "pct_error": -6.99,
+          "pred": 3.93,
           "realized": 3.67,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-05",
-          "error": -0.23,
-          "pct_error": -6.27,
-          "pred": 3.92,
+          "error": -0.22,
+          "pct_error": -6.08,
+          "pred": 3.91,
           "realized": 3.69,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9824,16 +9824,16 @@
         {
           "month": "2014-06",
           "error": -0.37,
-          "pct_error": -10.11,
+          "pct_error": -9.92,
           "pred": 4.0,
           "realized": 3.63,
-          "inside_68": 0.6,
+          "inside_68": 0.8,
           "inside_95": 1.0
         },
         {
           "month": "2014-07",
-          "error": -0.46,
-          "pct_error": -12.63,
+          "error": -0.45,
+          "pct_error": -12.43,
           "pred": 3.94,
           "realized": 3.49,
           "inside_68": 0.25,
@@ -9841,27 +9841,27 @@
         },
         {
           "month": "2014-08",
-          "error": -0.37,
-          "pct_error": -10.49,
-          "pred": 3.79,
+          "error": -0.36,
+          "pct_error": -10.3,
+          "pred": 3.78,
           "realized": 3.42,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-09",
-          "error": -0.5,
-          "pct_error": -14.75,
-          "pred": 3.71,
+          "error": -0.49,
+          "pct_error": -14.55,
+          "pred": 3.7,
           "realized": 3.21,
           "inside_68": 0.4,
           "inside_95": 1.0
         },
         {
           "month": "2014-10",
-          "error": -0.4,
-          "pct_error": -12.53,
-          "pred": 3.31,
+          "error": -0.39,
+          "pct_error": -12.37,
+          "pred": 3.3,
           "realized": 2.91,
           "inside_68": 0.75,
           "inside_95": 1.0
@@ -9869,7 +9869,7 @@
         {
           "month": "2014-11",
           "error": -0.5,
-          "pct_error": -17.28,
+          "pct_error": -17.11,
           "pred": 3.1,
           "realized": 2.6,
           "inside_68": 0.25,
@@ -9878,16 +9878,16 @@
         {
           "month": "2014-12",
           "error": -0.5,
-          "pct_error": -19.78,
-          "pred": 2.66,
+          "pct_error": -19.59,
+          "pred": 2.65,
           "realized": 2.15,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-01",
-          "error": -0.14,
-          "pct_error": -6.24,
+          "error": -0.13,
+          "pct_error": -6.02,
           "pred": 2.35,
           "realized": 2.22,
           "inside_68": 1.0,
@@ -9895,17 +9895,17 @@
         },
         {
           "month": "2015-02",
-          "error": 0.02,
-          "pct_error": 0.99,
-          "pred": 2.45,
+          "error": 0.03,
+          "pct_error": 1.21,
+          "pred": 2.44,
           "realized": 2.47,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-03",
-          "error": 0.1,
-          "pct_error": 4.14,
+          "error": 0.11,
+          "pct_error": 4.33,
           "pred": 2.36,
           "realized": 2.46,
           "inside_68": 1.0,
@@ -9913,9 +9913,9 @@
         },
         {
           "month": "2015-04",
-          "error": 0.01,
-          "pct_error": 0.48,
-          "pred": 2.71,
+          "error": 0.02,
+          "pct_error": 0.74,
+          "pred": 2.7,
           "realized": 2.72,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9923,7 +9923,7 @@
         {
           "month": "2015-05",
           "error": -0.03,
-          "pct_error": -1.2,
+          "pct_error": -0.96,
           "pred": 2.83,
           "realized": 2.8,
           "inside_68": 1.0,
@@ -9931,9 +9931,9 @@
         },
         {
           "month": "2015-06",
-          "error": -0.04,
-          "pct_error": -1.25,
-          "pred": 2.83,
+          "error": -0.03,
+          "pct_error": -1.02,
+          "pred": 2.82,
           "realized": 2.79,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9941,26 +9941,26 @@
         {
           "month": "2015-07",
           "error": 0.06,
-          "pct_error": 2.08,
-          "pred": 2.61,
+          "pct_error": 2.31,
+          "pred": 2.6,
           "realized": 2.67,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-08",
-          "error": -0.05,
-          "pct_error": -1.81,
-          "pred": 2.44,
+          "error": -0.04,
+          "pct_error": -1.57,
+          "pred": 2.43,
           "realized": 2.39,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-09",
-          "error": -0.19,
-          "pct_error": -7.85,
-          "pred": 2.48,
+          "error": -0.18,
+          "pct_error": -7.58,
+          "pred": 2.47,
           "realized": 2.29,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9968,17 +9968,17 @@
         {
           "month": "2015-10",
           "error": -0.14,
-          "pct_error": -6.24,
-          "pred": 2.33,
+          "pct_error": -6.03,
+          "pred": 2.32,
           "realized": 2.18,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-11",
-          "error": -0.2,
-          "pct_error": -9.08,
-          "pred": 2.24,
+          "error": -0.19,
+          "pct_error": -8.86,
+          "pred": 2.23,
           "realized": 2.04,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -9986,26 +9986,26 @@
         {
           "month": "2015-12",
           "error": -0.12,
-          "pct_error": -5.88,
-          "pred": 2.07,
+          "pct_error": -5.65,
+          "pred": 2.06,
           "realized": 1.95,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-01",
-          "error": -0.2,
-          "pct_error": -10.09,
-          "pred": 1.96,
+          "error": -0.19,
+          "pct_error": -9.85,
+          "pred": 1.95,
           "realized": 1.76,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-02",
-          "error": -0.0,
-          "pct_error": -0.15,
-          "pred": 1.94,
+          "error": 0.0,
+          "pct_error": 0.11,
+          "pred": 1.93,
           "realized": 1.93,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10013,7 +10013,7 @@
         {
           "month": "2016-03",
           "error": -0.01,
-          "pct_error": -0.64,
+          "pct_error": -0.41,
           "pred": 2.12,
           "realized": 2.11,
           "inside_68": 1.0,
@@ -10021,36 +10021,36 @@
         },
         {
           "month": "2016-04",
-          "error": -0.08,
-          "pct_error": -3.76,
-          "pred": 2.33,
+          "error": -0.07,
+          "pct_error": -3.46,
+          "pred": 2.32,
           "realized": 2.25,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-05",
-          "error": -0.15,
-          "pct_error": -6.57,
-          "pred": 2.51,
+          "error": -0.14,
+          "pct_error": -6.29,
+          "pred": 2.5,
           "realized": 2.36,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-06",
-          "error": -0.32,
-          "pct_error": -13.53,
-          "pred": 2.56,
+          "error": -0.31,
+          "pct_error": -13.26,
+          "pred": 2.55,
           "realized": 2.24,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-07",
-          "error": -0.32,
-          "pct_error": -14.18,
-          "pred": 2.48,
+          "error": -0.31,
+          "pct_error": -13.9,
+          "pred": 2.47,
           "realized": 2.16,
           "inside_68": 0.75,
           "inside_95": 1.0
@@ -10058,8 +10058,8 @@
         {
           "month": "2016-08",
           "error": -0.23,
-          "pct_error": -10.75,
-          "pred": 2.46,
+          "pct_error": -10.45,
+          "pred": 2.45,
           "realized": 2.22,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10067,8 +10067,8 @@
         {
           "month": "2016-09",
           "error": -0.21,
-          "pct_error": -9.61,
-          "pred": 2.47,
+          "pct_error": -9.32,
+          "pred": 2.46,
           "realized": 2.25,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10076,8 +10076,8 @@
         {
           "month": "2016-10",
           "error": -0.2,
-          "pct_error": -9.09,
-          "pred": 2.4,
+          "pct_error": -8.88,
+          "pred": 2.39,
           "realized": 2.19,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10085,17 +10085,17 @@
         {
           "month": "2016-11",
           "error": -0.05,
-          "pct_error": -2.39,
-          "pred": 2.31,
+          "pct_error": -2.17,
+          "pred": 2.3,
           "realized": 2.25,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-12",
-          "error": -0.12,
-          "pct_error": -5.15,
-          "pred": 2.48,
+          "error": -0.11,
+          "pct_error": -4.94,
+          "pred": 2.47,
           "realized": 2.36,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10103,16 +10103,16 @@
         {
           "month": "2017-01",
           "error": -0.18,
-          "pct_error": -7.78,
-          "pred": 2.49,
+          "pct_error": -7.57,
+          "pred": 2.48,
           "realized": 2.3,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-02",
-          "error": -0.18,
-          "pct_error": -7.68,
+          "error": -0.17,
+          "pct_error": -7.47,
           "pred": 2.5,
           "realized": 2.33,
           "inside_68": 1.0,
@@ -10121,7 +10121,7 @@
         {
           "month": "2017-03",
           "error": 0.02,
-          "pct_error": 0.72,
+          "pct_error": 0.93,
           "pred": 2.4,
           "realized": 2.42,
           "inside_68": 1.0,
@@ -10129,26 +10129,26 @@
         },
         {
           "month": "2017-04",
-          "error": -0.24,
-          "pct_error": -9.96,
-          "pred": 2.63,
+          "error": -0.23,
+          "pct_error": -9.7,
+          "pred": 2.62,
           "realized": 2.39,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-05",
-          "error": -0.21,
-          "pct_error": -8.76,
-          "pred": 2.57,
+          "error": -0.2,
+          "pct_error": -8.49,
+          "pred": 2.56,
           "realized": 2.36,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-06",
-          "error": -0.19,
-          "pct_error": -7.96,
+          "error": -0.18,
+          "pct_error": -7.68,
           "pred": 2.47,
           "realized": 2.29,
           "inside_68": 1.0,
@@ -10156,8 +10156,8 @@
         },
         {
           "month": "2017-07",
-          "error": -0.14,
-          "pct_error": -6.04,
+          "error": -0.13,
+          "pct_error": -5.76,
           "pred": 2.51,
           "realized": 2.37,
           "inside_68": 1.0,
@@ -10166,26 +10166,26 @@
         {
           "month": "2017-08",
           "error": 0.11,
-          "pct_error": 4.53,
-          "pred": 2.54,
+          "pct_error": 4.8,
+          "pred": 2.53,
           "realized": 2.65,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-09",
-          "error": -0.07,
-          "pct_error": -2.7,
-          "pred": 2.58,
+          "error": -0.06,
+          "pct_error": -2.45,
+          "pred": 2.57,
           "realized": 2.51,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-10",
-          "error": 0.09,
-          "pct_error": 3.68,
-          "pred": 2.46,
+          "error": 0.1,
+          "pct_error": 3.87,
+          "pred": 2.45,
           "realized": 2.55,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10193,8 +10193,8 @@
         {
           "month": "2017-11",
           "error": -0.12,
-          "pct_error": -4.71,
-          "pred": 2.6,
+          "pct_error": -4.52,
+          "pred": 2.59,
           "realized": 2.48,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10202,8 +10202,8 @@
         {
           "month": "2017-12",
           "error": -0.07,
-          "pct_error": -2.97,
-          "pred": 2.62,
+          "pct_error": -2.77,
+          "pred": 2.61,
           "realized": 2.54,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10211,7 +10211,7 @@
         {
           "month": "2018-01",
           "error": -0.16,
-          "pct_error": -6.23,
+          "pct_error": -6.04,
           "pred": 2.75,
           "realized": 2.59,
           "inside_68": 1.0,
@@ -10219,9 +10219,9 @@
         },
         {
           "month": "2018-02",
-          "error": -0.14,
-          "pct_error": -5.34,
-          "pred": 2.73,
+          "error": -0.13,
+          "pct_error": -5.15,
+          "pred": 2.72,
           "realized": 2.59,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10229,8 +10229,8 @@
         {
           "month": "2018-03",
           "error": -0.01,
-          "pct_error": -0.43,
-          "pred": 2.75,
+          "pct_error": -0.24,
+          "pred": 2.74,
           "realized": 2.73,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10238,7 +10238,7 @@
         {
           "month": "2018-04",
           "error": -0.11,
-          "pct_error": -4.13,
+          "pct_error": -3.89,
           "pred": 3.0,
           "realized": 2.89,
           "inside_68": 1.0,
@@ -10246,35 +10246,35 @@
         },
         {
           "month": "2018-05",
-          "error": -0.23,
-          "pct_error": -7.84,
-          "pred": 3.12,
+          "error": -0.22,
+          "pct_error": -7.61,
+          "pred": 3.11,
           "realized": 2.89,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-06",
-          "error": -0.16,
-          "pct_error": -5.56,
-          "pred": 3.01,
+          "error": -0.15,
+          "pct_error": -5.33,
+          "pred": 3.0,
           "realized": 2.85,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-07",
-          "error": -0.29,
-          "pct_error": -10.14,
-          "pred": 3.13,
+          "error": -0.28,
+          "pct_error": -9.91,
+          "pred": 3.12,
           "realized": 2.84,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-08",
-          "error": -0.22,
-          "pct_error": -7.65,
+          "error": -0.21,
+          "pct_error": -7.42,
           "pred": 3.05,
           "realized": 2.84,
           "inside_68": 1.0,
@@ -10283,26 +10283,26 @@
         {
           "month": "2018-09",
           "error": -0.22,
-          "pct_error": -7.89,
-          "pred": 3.1,
+          "pct_error": -7.66,
+          "pred": 3.09,
           "realized": 2.87,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-10",
-          "error": -0.29,
-          "pct_error": -10.02,
-          "pred": 2.97,
+          "error": -0.28,
+          "pct_error": -9.85,
+          "pred": 2.96,
           "realized": 2.68,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-11",
-          "error": -0.23,
-          "pct_error": -8.51,
-          "pred": 2.62,
+          "error": -0.22,
+          "pct_error": -8.32,
+          "pred": 2.61,
           "realized": 2.39,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10310,7 +10310,7 @@
         {
           "month": "2018-12",
           "error": -0.12,
-          "pct_error": -5.1,
+          "pct_error": -4.9,
           "pred": 2.37,
           "realized": 2.25,
           "inside_68": 1.0,
@@ -10318,17 +10318,17 @@
         },
         {
           "month": "2019-01",
-          "error": -0.14,
-          "pct_error": -6.14,
-          "pred": 2.45,
+          "error": -0.13,
+          "pct_error": -5.93,
+          "pred": 2.44,
           "realized": 2.31,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-02",
-          "error": -0.02,
-          "pct_error": -0.74,
+          "error": -0.01,
+          "pct_error": -0.53,
           "pred": 2.53,
           "realized": 2.52,
           "inside_68": 1.0,
@@ -10337,25 +10337,25 @@
         {
           "month": "2019-03",
           "error": 0.16,
-          "pct_error": 6.32,
-          "pred": 2.62,
+          "pct_error": 6.51,
+          "pred": 2.61,
           "realized": 2.78,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-04",
-          "error": -0.08,
-          "pct_error": -2.87,
-          "pred": 2.95,
+          "error": -0.07,
+          "pct_error": -2.64,
+          "pred": 2.94,
           "realized": 2.86,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-05",
-          "error": -0.17,
-          "pct_error": -5.87,
+          "error": -0.16,
+          "pct_error": -5.64,
           "pred": 2.88,
           "realized": 2.72,
           "inside_68": 1.0,
@@ -10364,26 +10364,26 @@
         {
           "month": "2019-06",
           "error": 0.05,
-          "pct_error": 1.7,
-          "pred": 2.7,
+          "pct_error": 1.94,
+          "pred": 2.69,
           "realized": 2.75,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-07",
-          "error": -0.16,
-          "pct_error": -5.73,
-          "pred": 2.8,
+          "error": -0.15,
+          "pct_error": -5.5,
+          "pred": 2.79,
           "realized": 2.64,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-08",
-          "error": -0.14,
-          "pct_error": -5.34,
-          "pred": 2.72,
+          "error": -0.13,
+          "pct_error": -5.09,
+          "pred": 2.71,
           "realized": 2.58,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10391,7 +10391,7 @@
         {
           "month": "2019-09",
           "error": -0.16,
-          "pct_error": -6.29,
+          "pct_error": -6.04,
           "pred": 2.79,
           "realized": 2.63,
           "inside_68": 1.0,
@@ -10399,17 +10399,17 @@
         },
         {
           "month": "2019-10",
-          "error": 0.08,
-          "pct_error": 3.13,
-          "pred": 2.52,
+          "error": 0.09,
+          "pct_error": 3.31,
+          "pred": 2.51,
           "realized": 2.6,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-11",
-          "error": -0.05,
-          "pct_error": -1.92,
+          "error": -0.04,
+          "pct_error": -1.74,
           "pred": 2.6,
           "realized": 2.55,
           "inside_68": 1.0,
@@ -10417,27 +10417,27 @@
         },
         {
           "month": "2019-12",
-          "error": -0.11,
-          "pct_error": -4.17,
-          "pred": 2.66,
+          "error": -0.1,
+          "pct_error": -3.98,
+          "pred": 2.65,
           "realized": 2.55,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-01",
-          "error": -0.19,
-          "pct_error": -7.24,
-          "pred": 2.63,
+          "error": -0.18,
+          "pct_error": -7.06,
+          "pred": 2.62,
           "realized": 2.44,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-02",
-          "error": -0.15,
-          "pct_error": -5.93,
-          "pred": 2.44,
+          "error": -0.14,
+          "pct_error": -5.73,
+          "pred": 2.43,
           "realized": 2.29,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10445,26 +10445,26 @@
         {
           "month": "2020-03",
           "error": -0.03,
-          "pct_error": -1.03,
-          "pred": 1.91,
+          "pct_error": -0.83,
+          "pred": 1.9,
           "realized": 1.87,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-04",
-          "error": 0.4,
-          "pct_error": 22.4,
-          "pred": 1.47,
+          "error": 0.41,
+          "pct_error": 22.73,
+          "pred": 1.46,
           "realized": 1.87,
           "inside_68": 0.75,
           "inside_95": 0.75
         },
         {
           "month": "2020-05",
-          "error": 0.04,
-          "pct_error": 2.34,
-          "pred": 2.02,
+          "error": 0.05,
+          "pct_error": 2.67,
+          "pred": 2.01,
           "realized": 2.06,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10472,7 +10472,7 @@
         {
           "month": "2020-06",
           "error": -0.11,
-          "pct_error": -5.33,
+          "pct_error": -5.02,
           "pred": 2.29,
           "realized": 2.18,
           "inside_68": 1.0,
@@ -10480,18 +10480,18 @@
         },
         {
           "month": "2020-07",
-          "error": -0.19,
-          "pct_error": -8.59,
-          "pred": 2.36,
+          "error": -0.18,
+          "pct_error": -8.3,
+          "pred": 2.35,
           "realized": 2.17,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-08",
-          "error": -0.21,
-          "pct_error": -9.43,
-          "pred": 2.4,
+          "error": -0.2,
+          "pct_error": -9.14,
+          "pred": 2.39,
           "realized": 2.19,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10499,8 +10499,8 @@
         {
           "month": "2020-09",
           "error": -0.16,
-          "pct_error": -7.44,
-          "pred": 2.32,
+          "pct_error": -7.15,
+          "pred": 2.31,
           "realized": 2.16,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10508,25 +10508,25 @@
         {
           "month": "2020-10",
           "error": -0.04,
-          "pct_error": -1.99,
-          "pred": 2.15,
+          "pct_error": -1.78,
+          "pred": 2.14,
           "realized": 2.11,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-11",
-          "error": -0.02,
-          "pct_error": -0.74,
-          "pred": 2.2,
+          "error": -0.01,
+          "pct_error": -0.52,
+          "pred": 2.19,
           "realized": 2.18,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-12",
-          "error": -0.01,
-          "pct_error": -0.31,
+          "error": -0.0,
+          "pct_error": -0.1,
           "pred": 2.34,
           "realized": 2.33,
           "inside_68": 1.0,
@@ -10534,9 +10534,9 @@
         },
         {
           "month": "2021-01",
-          "error": 0.05,
-          "pct_error": 2.23,
-          "pred": 2.45,
+          "error": 0.06,
+          "pct_error": 2.44,
+          "pred": 2.44,
           "realized": 2.5,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10544,7 +10544,7 @@
         {
           "month": "2021-02",
           "error": 0.18,
-          "pct_error": 7.06,
+          "pct_error": 7.25,
           "pred": 2.62,
           "realized": 2.8,
           "inside_68": 1.0,
@@ -10552,8 +10552,8 @@
         },
         {
           "month": "2021-03",
-          "error": 0.11,
-          "pct_error": 4.01,
+          "error": 0.12,
+          "pct_error": 4.18,
           "pred": 2.74,
           "realized": 2.86,
           "inside_68": 1.0,
@@ -10561,8 +10561,8 @@
         },
         {
           "month": "2021-04",
-          "error": 0.1,
-          "pct_error": 3.51,
+          "error": 0.11,
+          "pct_error": 3.74,
           "pred": 2.87,
           "realized": 2.97,
           "inside_68": 1.0,
@@ -10570,8 +10570,8 @@
         },
         {
           "month": "2021-05",
-          "error": 0.06,
-          "pct_error": 2.07,
+          "error": 0.07,
+          "pct_error": 2.29,
           "pred": 2.99,
           "realized": 3.06,
           "inside_68": 1.0,
@@ -10580,8 +10580,8 @@
         {
           "month": "2021-06",
           "error": -0.01,
-          "pct_error": -0.44,
-          "pred": 3.15,
+          "pct_error": -0.22,
+          "pred": 3.14,
           "realized": 3.14,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10589,25 +10589,25 @@
         {
           "month": "2021-07",
           "error": 0.01,
-          "pct_error": 0.22,
-          "pred": 3.16,
+          "pct_error": 0.43,
+          "pred": 3.15,
           "realized": 3.16,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-08",
-          "error": 0.11,
-          "pct_error": 3.57,
-          "pred": 3.06,
+          "error": 0.12,
+          "pct_error": 3.78,
+          "pred": 3.05,
           "realized": 3.17,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-09",
-          "error": 0.15,
-          "pct_error": 4.68,
+          "error": 0.16,
+          "pct_error": 4.89,
           "pred": 3.14,
           "realized": 3.29,
           "inside_68": 1.0,
@@ -10616,7 +10616,7 @@
         {
           "month": "2021-10",
           "error": 0.19,
-          "pct_error": 5.74,
+          "pct_error": 5.89,
           "pred": 3.21,
           "realized": 3.4,
           "inside_68": 1.0,
@@ -10624,8 +10624,8 @@
         },
         {
           "month": "2021-11",
-          "error": 0.17,
-          "pct_error": 5.04,
+          "error": 0.18,
+          "pct_error": 5.18,
           "pred": 3.15,
           "realized": 3.32,
           "inside_68": 1.0,
@@ -10633,17 +10633,17 @@
         },
         {
           "month": "2021-12",
-          "error": 0.34,
-          "pct_error": 10.41,
-          "pred": 2.96,
+          "error": 0.35,
+          "pct_error": 10.56,
+          "pred": 2.95,
           "realized": 3.3,
           "inside_68": 0.75,
           "inside_95": 1.0
         },
         {
           "month": "2022-01",
-          "error": 0.25,
-          "pct_error": 7.7,
+          "error": 0.26,
+          "pct_error": 7.85,
           "pred": 3.23,
           "realized": 3.49,
           "inside_68": 1.0,
@@ -10652,8 +10652,8 @@
         {
           "month": "2022-02",
           "error": 0.7,
-          "pct_error": 19.79,
-          "pred": 3.53,
+          "pct_error": 19.94,
+          "pred": 3.52,
           "realized": 4.22,
           "inside_68": 0.0,
           "inside_95": 1.0
@@ -10661,7 +10661,7 @@
         {
           "month": "2022-03",
           "error": 0.16,
-          "pct_error": 3.62,
+          "pct_error": 3.75,
           "pred": 3.95,
           "realized": 4.11,
           "inside_68": 1.0,
@@ -10670,61 +10670,61 @@
         {
           "month": "2022-04",
           "error": 0.5,
-          "pct_error": 12.12,
-          "pred": 3.9,
+          "pct_error": 12.29,
+          "pred": 3.89,
           "realized": 4.4,
           "inside_68": 0.5,
           "inside_95": 1.0
         },
         {
           "month": "2022-05",
-          "error": 0.75,
-          "pct_error": 16.89,
-          "pred": 4.12,
+          "error": 0.76,
+          "pct_error": 17.05,
+          "pred": 4.11,
           "realized": 4.87,
           "inside_68": 0.0,
           "inside_95": 0.8
         },
         {
           "month": "2022-06",
-          "error": 0.31,
-          "pct_error": 6.32,
-          "pred": 4.25,
+          "error": 0.32,
+          "pct_error": 6.46,
+          "pred": 4.24,
           "realized": 4.56,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-07",
-          "error": 0.06,
-          "pct_error": 1.37,
-          "pred": 3.95,
+          "error": 0.07,
+          "pct_error": 1.52,
+          "pred": 3.94,
           "realized": 4.01,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-08",
-          "error": 0.05,
-          "pct_error": 1.2,
-          "pred": 3.68,
+          "error": 0.06,
+          "pct_error": 1.38,
+          "pred": 3.67,
           "realized": 3.73,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-09",
-          "error": 0.36,
-          "pct_error": 9.79,
-          "pred": 3.47,
+          "error": 0.37,
+          "pct_error": 9.97,
+          "pred": 3.46,
           "realized": 3.83,
           "inside_68": 0.75,
           "inside_95": 1.0
         },
         {
           "month": "2022-10",
-          "error": 0.35,
-          "pct_error": 9.24,
+          "error": 0.36,
+          "pct_error": 9.37,
           "pred": 3.34,
           "realized": 3.7,
           "inside_68": 0.6,
@@ -10732,9 +10732,9 @@
         },
         {
           "month": "2022-11",
-          "error": -0.07,
-          "pct_error": -1.79,
-          "pred": 3.28,
+          "error": -0.06,
+          "pct_error": -1.66,
+          "pred": 3.27,
           "realized": 3.21,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10742,16 +10742,16 @@
         {
           "month": "2022-12",
           "error": 0.22,
-          "pct_error": 6.77,
-          "pred": 3.09,
+          "pct_error": 6.92,
+          "pred": 3.08,
           "realized": 3.3,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-01",
-          "error": 0.25,
-          "pct_error": 7.69,
+          "error": 0.26,
+          "pct_error": 7.84,
           "pred": 3.15,
           "realized": 3.41,
           "inside_68": 1.0,
@@ -10760,35 +10760,35 @@
         {
           "month": "2023-02",
           "error": 0.33,
-          "pct_error": 9.63,
-          "pred": 3.1,
+          "pct_error": 9.78,
+          "pred": 3.09,
           "realized": 3.42,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-03",
-          "error": 0.57,
-          "pct_error": 16.78,
-          "pred": 3.03,
+          "error": 0.58,
+          "pct_error": 16.93,
+          "pred": 3.02,
           "realized": 3.6,
           "inside_68": 0.25,
           "inside_95": 1.0
         },
         {
           "month": "2023-04",
-          "error": 0.19,
-          "pct_error": 5.28,
-          "pred": 3.36,
+          "error": 0.2,
+          "pct_error": 5.47,
+          "pred": 3.35,
           "realized": 3.55,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-05",
-          "error": 0.39,
-          "pct_error": 10.97,
-          "pred": 3.18,
+          "error": 0.4,
+          "pct_error": 11.15,
+          "pred": 3.17,
           "realized": 3.57,
           "inside_68": 0.6,
           "inside_95": 1.0
@@ -10796,8 +10796,8 @@
         {
           "month": "2023-06",
           "error": 0.45,
-          "pct_error": 12.52,
-          "pred": 3.11,
+          "pct_error": 12.71,
+          "pred": 3.1,
           "realized": 3.56,
           "inside_68": 0.25,
           "inside_95": 1.0
@@ -10805,17 +10805,17 @@
         {
           "month": "2023-07",
           "error": 0.58,
-          "pct_error": 16.08,
-          "pred": 3.25,
+          "pct_error": 16.26,
+          "pred": 3.24,
           "realized": 3.82,
           "inside_68": 0.2,
           "inside_95": 1.0
         },
         {
           "month": "2023-08",
-          "error": 0.44,
-          "pct_error": 11.45,
-          "pred": 3.4,
+          "error": 0.45,
+          "pct_error": 11.63,
+          "pred": 3.39,
           "realized": 3.84,
           "inside_68": 0.5,
           "inside_95": 1.0
@@ -10823,26 +10823,26 @@
         {
           "month": "2023-09",
           "error": 0.07,
-          "pct_error": 1.8,
-          "pred": 3.58,
+          "pct_error": 1.97,
+          "pred": 3.57,
           "realized": 3.65,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-10",
-          "error": 0.01,
-          "pct_error": 0.36,
-          "pred": 3.34,
+          "error": 0.02,
+          "pct_error": 0.5,
+          "pred": 3.33,
           "realized": 3.35,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-11",
-          "error": 0.0,
-          "pct_error": 0.14,
-          "pred": 3.13,
+          "error": 0.01,
+          "pct_error": 0.3,
+          "pred": 3.12,
           "realized": 3.13,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10850,7 +10850,7 @@
         {
           "month": "2023-12",
           "error": 0.08,
-          "pct_error": 2.43,
+          "pct_error": 2.59,
           "pred": 2.99,
           "realized": 3.07,
           "inside_68": 1.0,
@@ -10858,9 +10858,9 @@
         },
         {
           "month": "2024-01",
-          "error": 0.17,
-          "pct_error": 5.64,
-          "pred": 3.02,
+          "error": 0.18,
+          "pct_error": 5.8,
+          "pred": 3.01,
           "realized": 3.19,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10868,8 +10868,8 @@
         {
           "month": "2024-02",
           "error": 0.33,
-          "pct_error": 10.23,
-          "pred": 3.1,
+          "pct_error": 10.39,
+          "pred": 3.09,
           "realized": 3.43,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10877,7 +10877,7 @@
         {
           "month": "2024-03",
           "error": 0.41,
-          "pct_error": 11.94,
+          "pct_error": 12.09,
           "pred": 3.19,
           "realized": 3.6,
           "inside_68": 0.5,
@@ -10885,9 +10885,9 @@
         },
         {
           "month": "2024-04",
-          "error": 0.1,
-          "pct_error": 2.89,
-          "pred": 3.52,
+          "error": 0.11,
+          "pct_error": 3.08,
+          "pred": 3.51,
           "realized": 3.62,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -10898,96 +10898,96 @@
           "year": 2012,
           "mae": 0.11,
           "rmse": 0.13,
-          "bias": -0.02,
-          "pct_error": 3.07,
+          "bias": -0.01,
+          "pct_error": 3.08,
           "n": 53
         },
         {
           "year": 2013,
-          "mae": 0.29,
-          "rmse": 0.35,
+          "mae": 0.28,
+          "rmse": 0.34,
           "bias": -0.23,
-          "pct_error": 8.25,
+          "pct_error": 8.15,
           "n": 52
         },
         {
           "year": 2014,
-          "mae": 0.34,
+          "mae": 0.33,
           "rmse": 0.37,
-          "bias": -0.34,
-          "pct_error": 10.43,
+          "bias": -0.33,
+          "pct_error": 10.26,
           "n": 52
         },
         {
           "year": 2015,
           "mae": 0.1,
           "rmse": 0.13,
-          "bias": -0.06,
-          "pct_error": 4.25,
+          "bias": -0.05,
+          "pct_error": 4.16,
           "n": 52
         },
         {
           "year": 2016,
-          "mae": 0.17,
-          "rmse": 0.2,
-          "bias": -0.16,
-          "pct_error": 7.61,
+          "mae": 0.16,
+          "rmse": 0.19,
+          "bias": -0.15,
+          "pct_error": 7.4,
           "n": 52
         },
         {
           "year": 2017,
           "mae": 0.14,
           "rmse": 0.16,
-          "bias": -0.1,
-          "pct_error": 5.98,
+          "bias": -0.09,
+          "pct_error": 5.86,
           "n": 52
         },
         {
           "year": 2018,
           "mae": 0.18,
-          "rmse": 0.21,
+          "rmse": 0.2,
           "bias": -0.18,
-          "pct_error": 6.7,
+          "pct_error": 6.5,
           "n": 53
         },
         {
           "year": 2019,
           "mae": 0.11,
           "rmse": 0.13,
-          "bias": -0.07,
-          "pct_error": 4.41,
+          "bias": -0.06,
+          "pct_error": 4.29,
           "n": 52
         },
         {
           "year": 2020,
           "mae": 0.15,
           "rmse": 0.26,
-          "bias": -0.06,
-          "pct_error": 7.08,
+          "bias": -0.05,
+          "pct_error": 6.92,
           "n": 52
         },
         {
           "year": 2021,
           "mae": 0.13,
           "rmse": 0.16,
-          "bias": 0.12,
-          "pct_error": 4.28,
+          "bias": 0.13,
+          "pct_error": 4.42,
           "n": 52
         },
         {
           "year": 2022,
-          "mae": 0.32,
-          "rmse": 0.4,
+          "mae": 0.33,
+          "rmse": 0.41,
           "bias": 0.31,
-          "pct_error": 8.21,
+          "pct_error": 8.33,
           "n": 52
         },
         {
           "year": 2023,
-          "mae": 0.29,
+          "mae": 0.3,
           "rmse": 0.36,
-          "bias": 0.28,
-          "pct_error": 8.28,
+          "bias": 0.29,
+          "pct_error": 8.41,
           "n": 52
         },
         {
@@ -10995,7 +10995,7 @@
           "mae": 0.25,
           "rmse": 0.28,
           "bias": 0.25,
-          "pct_error": 7.56,
+          "pct_error": 7.72,
           "n": 17
         }
       ]
@@ -11005,11 +11005,11 @@
       "n": 639,
       "date_start": "2012-01-02",
       "date_end": "2024-03-25",
-      "bias": -0.04,
+      "bias": -0.03,
       "mae": 0.25,
-      "rmse": 0.33,
+      "rmse": 0.32,
       "naive_rmse": 0.29,
-      "r2": 0.74,
+      "r2": 0.75,
       "hit_rate": 0.56,
       "within_10pct": 0.68,
       "within_20pct": 0.92,
@@ -11023,17 +11023,17 @@
         {
           "month": "2012-01",
           "error": 0.14,
-          "pct_error": 4.1,
-          "pred": 3.69,
+          "pct_error": 4.25,
+          "pred": 3.68,
           "realized": 3.83,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-02",
-          "error": 0.15,
-          "pct_error": 4.31,
-          "pred": 3.77,
+          "error": 0.16,
+          "pct_error": 4.46,
+          "pred": 3.76,
           "realized": 3.92,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11041,35 +11041,35 @@
         {
           "month": "2012-03",
           "error": -0.11,
-          "pct_error": -2.97,
-          "pred": 3.89,
+          "pct_error": -2.83,
+          "pred": 3.88,
           "realized": 3.77,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-04",
-          "error": -0.42,
-          "pct_error": -10.68,
-          "pred": 3.98,
+          "error": -0.41,
+          "pct_error": -10.5,
+          "pred": 3.97,
           "realized": 3.56,
           "inside_68": 0.8,
           "inside_95": 1.0
         },
         {
           "month": "2012-05",
-          "error": -0.31,
-          "pct_error": -8.21,
-          "pred": 3.73,
+          "error": -0.3,
+          "pct_error": -8.02,
+          "pred": 3.72,
           "realized": 3.42,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-06",
-          "error": 0.22,
-          "pct_error": 6.42,
-          "pred": 3.43,
+          "error": 0.23,
+          "pct_error": 6.61,
+          "pred": 3.42,
           "realized": 3.65,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11077,25 +11077,25 @@
         {
           "month": "2012-07",
           "error": 0.28,
-          "pct_error": 8.1,
-          "pred": 3.56,
+          "pct_error": 8.3,
+          "pred": 3.55,
           "realized": 3.83,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-08",
-          "error": 0.06,
-          "pct_error": 1.63,
-          "pred": 3.73,
+          "error": 0.07,
+          "pct_error": 1.81,
+          "pred": 3.72,
           "realized": 3.79,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-09",
-          "error": -0.28,
-          "pct_error": -7.26,
+          "error": -0.27,
+          "pct_error": -7.08,
           "pred": 3.76,
           "realized": 3.48,
           "inside_68": 1.0,
@@ -11103,9 +11103,9 @@
         },
         {
           "month": "2012-10",
-          "error": -0.1,
-          "pct_error": -2.64,
-          "pred": 3.44,
+          "error": -0.09,
+          "pct_error": -2.51,
+          "pred": 3.43,
           "realized": 3.34,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11113,16 +11113,16 @@
         {
           "month": "2012-11",
           "error": -0.07,
-          "pct_error": -2.14,
-          "pred": 3.38,
+          "pct_error": -2.0,
+          "pred": 3.37,
           "realized": 3.3,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-12",
-          "error": 0.19,
-          "pct_error": 5.93,
+          "error": 0.2,
+          "pct_error": 6.09,
           "pred": 3.41,
           "realized": 3.61,
           "inside_68": 1.0,
@@ -11131,7 +11131,7 @@
         {
           "month": "2013-01",
           "error": 0.14,
-          "pct_error": 4.14,
+          "pct_error": 4.3,
           "pred": 3.57,
           "realized": 3.71,
           "inside_68": 1.0,
@@ -11140,7 +11140,7 @@
         {
           "month": "2013-02",
           "error": -0.01,
-          "pct_error": -0.28,
+          "pct_error": -0.14,
           "pred": 3.59,
           "realized": 3.58,
           "inside_68": 1.0,
@@ -11149,34 +11149,34 @@
         {
           "month": "2013-03",
           "error": 0.07,
-          "pct_error": 1.78,
-          "pred": 3.52,
+          "pct_error": 1.92,
+          "pred": 3.51,
           "realized": 3.58,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-04",
-          "error": -0.06,
-          "pct_error": -1.66,
-          "pred": 3.69,
+          "error": -0.05,
+          "pct_error": -1.47,
+          "pred": 3.68,
           "realized": 3.63,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-05",
-          "error": -0.19,
-          "pct_error": -5.24,
-          "pred": 3.77,
+          "error": -0.18,
+          "pct_error": -5.05,
+          "pred": 3.76,
           "realized": 3.58,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-06",
-          "error": -0.17,
-          "pct_error": -4.59,
+          "error": -0.16,
+          "pct_error": -4.4,
           "pred": 3.76,
           "realized": 3.6,
           "inside_68": 1.0,
@@ -11184,8 +11184,8 @@
         },
         {
           "month": "2013-07",
-          "error": -0.41,
-          "pct_error": -11.27,
+          "error": -0.4,
+          "pct_error": -11.07,
           "pred": 3.96,
           "realized": 3.56,
           "inside_68": 1.0,
@@ -11193,8 +11193,8 @@
         },
         {
           "month": "2013-08",
-          "error": -0.65,
-          "pct_error": -18.15,
+          "error": -0.64,
+          "pct_error": -17.95,
           "pred": 4.02,
           "realized": 3.38,
           "inside_68": 0.0,
@@ -11202,35 +11202,35 @@
         },
         {
           "month": "2013-09",
-          "error": -0.76,
-          "pct_error": -21.36,
-          "pred": 4.01,
+          "error": -0.75,
+          "pct_error": -21.17,
+          "pred": 4.0,
           "realized": 3.25,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-10",
-          "error": -0.46,
-          "pct_error": -13.64,
-          "pred": 3.72,
+          "error": -0.45,
+          "pct_error": -13.49,
+          "pred": 3.71,
           "realized": 3.26,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-11",
-          "error": -0.24,
-          "pct_error": -7.27,
-          "pred": 3.56,
+          "error": -0.23,
+          "pct_error": -7.12,
+          "pred": 3.55,
           "realized": 3.32,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-12",
-          "error": -0.29,
-          "pct_error": -8.8,
+          "error": -0.28,
+          "pct_error": -8.64,
           "pred": 3.63,
           "realized": 3.34,
           "inside_68": 1.0,
@@ -11238,9 +11238,9 @@
         },
         {
           "month": "2014-01",
-          "error": -0.02,
-          "pct_error": -0.5,
-          "pred": 3.54,
+          "error": -0.01,
+          "pct_error": -0.34,
+          "pred": 3.53,
           "realized": 3.52,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11248,8 +11248,8 @@
         {
           "month": "2014-02",
           "error": -0.05,
-          "pct_error": -1.5,
-          "pred": 3.68,
+          "pct_error": -1.34,
+          "pred": 3.67,
           "realized": 3.63,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11257,52 +11257,52 @@
         {
           "month": "2014-03",
           "error": -0.02,
-          "pct_error": -0.7,
-          "pred": 3.71,
+          "pct_error": -0.55,
+          "pred": 3.7,
           "realized": 3.68,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-04",
-          "error": -0.23,
-          "pct_error": -6.24,
-          "pred": 3.92,
+          "error": -0.22,
+          "pct_error": -6.05,
+          "pred": 3.91,
           "realized": 3.69,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-05",
-          "error": -0.25,
-          "pct_error": -6.76,
-          "pred": 3.9,
+          "error": -0.24,
+          "pct_error": -6.57,
+          "pred": 3.89,
           "realized": 3.65,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-06",
-          "error": -0.49,
-          "pct_error": -13.23,
-          "pred": 3.99,
+          "error": -0.48,
+          "pct_error": -13.04,
+          "pred": 3.98,
           "realized": 3.5,
-          "inside_68": 0.8,
+          "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-07",
-          "error": -0.5,
-          "pct_error": -13.78,
-          "pred": 3.92,
+          "error": -0.49,
+          "pct_error": -13.59,
+          "pred": 3.91,
           "realized": 3.42,
-          "inside_68": 0.75,
+          "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-08",
-          "error": -0.51,
-          "pct_error": -14.6,
+          "error": -0.5,
+          "pct_error": -14.4,
           "pred": 3.75,
           "realized": 3.25,
           "inside_68": 0.75,
@@ -11310,17 +11310,17 @@
         },
         {
           "month": "2014-09",
-          "error": -0.75,
-          "pct_error": -21.92,
-          "pred": 3.69,
+          "error": -0.74,
+          "pct_error": -21.72,
+          "pred": 3.68,
           "realized": 2.94,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-10",
-          "error": -0.69,
-          "pct_error": -21.77,
+          "error": -0.68,
+          "pct_error": -21.61,
           "pred": 3.29,
           "realized": 2.6,
           "inside_68": 0.0,
@@ -11328,9 +11328,9 @@
         },
         {
           "month": "2014-11",
-          "error": -0.93,
-          "pct_error": -31.84,
-          "pred": 3.11,
+          "error": -0.92,
+          "pct_error": -31.67,
+          "pred": 3.1,
           "realized": 2.18,
           "inside_68": 0.0,
           "inside_95": 0.75
@@ -11338,7 +11338,7 @@
         {
           "month": "2014-12",
           "error": -0.48,
-          "pct_error": -18.35,
+          "pct_error": -18.16,
           "pred": 2.66,
           "realized": 2.18,
           "inside_68": 0.6,
@@ -11346,9 +11346,9 @@
         },
         {
           "month": "2015-01",
-          "error": 0.1,
-          "pct_error": 4.78,
-          "pred": 2.37,
+          "error": 0.11,
+          "pct_error": 5.0,
+          "pred": 2.36,
           "realized": 2.47,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11356,7 +11356,7 @@
         {
           "month": "2015-02",
           "error": -0.03,
-          "pct_error": -1.53,
+          "pct_error": -1.32,
           "pred": 2.47,
           "realized": 2.44,
           "inside_68": 1.0,
@@ -11365,7 +11365,7 @@
         {
           "month": "2015-03",
           "error": 0.28,
-          "pct_error": 11.3,
+          "pct_error": 11.49,
           "pred": 2.41,
           "realized": 2.69,
           "inside_68": 1.0,
@@ -11373,26 +11373,26 @@
         },
         {
           "month": "2015-04",
-          "error": 0.05,
-          "pct_error": 2.23,
-          "pred": 2.75,
+          "error": 0.06,
+          "pct_error": 2.5,
+          "pred": 2.74,
           "realized": 2.8,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-05",
-          "error": -0.05,
-          "pct_error": -1.81,
-          "pred": 2.86,
+          "error": -0.04,
+          "pct_error": -1.57,
+          "pred": 2.85,
           "realized": 2.81,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-06",
-          "error": -0.16,
-          "pct_error": -5.65,
+          "error": -0.15,
+          "pct_error": -5.42,
           "pred": 2.84,
           "realized": 2.68,
           "inside_68": 1.0,
@@ -11400,17 +11400,17 @@
         },
         {
           "month": "2015-07",
-          "error": -0.21,
-          "pct_error": -7.44,
-          "pred": 2.62,
+          "error": -0.2,
+          "pct_error": -7.21,
+          "pred": 2.61,
           "realized": 2.41,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-08",
-          "error": -0.16,
-          "pct_error": -6.12,
+          "error": -0.15,
+          "pct_error": -5.87,
           "pred": 2.45,
           "realized": 2.3,
           "inside_68": 1.0,
@@ -11419,16 +11419,16 @@
         {
           "month": "2015-09",
           "error": -0.3,
-          "pct_error": -12.86,
-          "pred": 2.49,
+          "pct_error": -12.59,
+          "pred": 2.48,
           "realized": 2.18,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-10",
-          "error": -0.3,
-          "pct_error": -12.93,
+          "error": -0.29,
+          "pct_error": -12.72,
           "pred": 2.34,
           "realized": 2.04,
           "inside_68": 1.0,
@@ -11437,8 +11437,8 @@
         {
           "month": "2015-11",
           "error": -0.3,
-          "pct_error": -14.11,
-          "pred": 2.27,
+          "pct_error": -13.89,
+          "pred": 2.26,
           "realized": 1.97,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11446,7 +11446,7 @@
         {
           "month": "2015-12",
           "error": -0.34,
-          "pct_error": -16.76,
+          "pct_error": -16.54,
           "pred": 2.1,
           "realized": 1.76,
           "inside_68": 1.0,
@@ -11454,9 +11454,9 @@
         },
         {
           "month": "2016-01",
-          "error": -0.09,
-          "pct_error": -4.27,
-          "pred": 1.99,
+          "error": -0.08,
+          "pct_error": -4.04,
+          "pred": 1.98,
           "realized": 1.9,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11464,8 +11464,8 @@
         {
           "month": "2016-02",
           "error": 0.12,
-          "pct_error": 6.66,
-          "pred": 1.99,
+          "pct_error": 6.92,
+          "pred": 1.98,
           "realized": 2.1,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11473,8 +11473,8 @@
         {
           "month": "2016-03",
           "error": 0.09,
-          "pct_error": 4.32,
-          "pred": 2.17,
+          "pct_error": 4.55,
+          "pred": 2.16,
           "realized": 2.25,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11482,7 +11482,7 @@
         {
           "month": "2016-04",
           "error": 0.01,
-          "pct_error": 0.28,
+          "pct_error": 0.58,
           "pred": 2.36,
           "realized": 2.37,
           "inside_68": 1.0,
@@ -11490,9 +11490,9 @@
         },
         {
           "month": "2016-05",
-          "error": -0.27,
-          "pct_error": -11.75,
-          "pred": 2.53,
+          "error": -0.26,
+          "pct_error": -11.47,
+          "pred": 2.52,
           "realized": 2.26,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11500,7 +11500,7 @@
         {
           "month": "2016-06",
           "error": -0.41,
-          "pct_error": -17.38,
+          "pct_error": -17.11,
           "pred": 2.57,
           "realized": 2.16,
           "inside_68": 1.0,
@@ -11508,9 +11508,9 @@
         },
         {
           "month": "2016-07",
-          "error": -0.28,
-          "pct_error": -12.38,
-          "pred": 2.5,
+          "error": -0.27,
+          "pct_error": -12.09,
+          "pred": 2.49,
           "realized": 2.22,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11518,7 +11518,7 @@
         {
           "month": "2016-08",
           "error": -0.22,
-          "pct_error": -10.3,
+          "pct_error": -10.01,
           "pred": 2.47,
           "realized": 2.25,
           "inside_68": 1.0,
@@ -11527,7 +11527,7 @@
         {
           "month": "2016-09",
           "error": -0.28,
-          "pct_error": -12.69,
+          "pct_error": -12.4,
           "pred": 2.48,
           "realized": 2.2,
           "inside_68": 1.0,
@@ -11535,8 +11535,8 @@
         },
         {
           "month": "2016-10",
-          "error": -0.18,
-          "pct_error": -7.81,
+          "error": -0.17,
+          "pct_error": -7.6,
           "pred": 2.41,
           "realized": 2.23,
           "inside_68": 1.0,
@@ -11545,7 +11545,7 @@
         {
           "month": "2016-11",
           "error": 0.04,
-          "pct_error": 1.69,
+          "pct_error": 1.91,
           "pred": 2.32,
           "realized": 2.36,
           "inside_68": 1.0,
@@ -11554,7 +11554,7 @@
         {
           "month": "2016-12",
           "error": -0.2,
-          "pct_error": -9.03,
+          "pct_error": -8.82,
           "pred": 2.5,
           "realized": 2.3,
           "inside_68": 1.0,
@@ -11563,16 +11563,16 @@
         {
           "month": "2017-01",
           "error": -0.18,
-          "pct_error": -7.78,
-          "pred": 2.51,
+          "pct_error": -7.58,
+          "pred": 2.5,
           "realized": 2.32,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-02",
-          "error": -0.1,
-          "pct_error": -4.2,
+          "error": -0.09,
+          "pct_error": -3.99,
           "pred": 2.51,
           "realized": 2.42,
           "inside_68": 1.0,
@@ -11580,9 +11580,9 @@
         },
         {
           "month": "2017-03",
-          "error": -0.03,
-          "pct_error": -1.19,
-          "pred": 2.42,
+          "error": -0.02,
+          "pct_error": -0.98,
+          "pred": 2.41,
           "realized": 2.39,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11590,17 +11590,17 @@
         {
           "month": "2017-04",
           "error": -0.26,
-          "pct_error": -10.89,
-          "pred": 2.64,
+          "pct_error": -10.62,
+          "pred": 2.63,
           "realized": 2.38,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-05",
-          "error": -0.29,
-          "pct_error": -12.12,
-          "pred": 2.58,
+          "error": -0.28,
+          "pct_error": -11.85,
+          "pred": 2.57,
           "realized": 2.29,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11608,8 +11608,8 @@
         {
           "month": "2017-06",
           "error": -0.11,
-          "pct_error": -4.72,
-          "pred": 2.48,
+          "pct_error": -4.45,
+          "pred": 2.47,
           "realized": 2.37,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11617,8 +11617,8 @@
         {
           "month": "2017-07",
           "error": 0.08,
-          "pct_error": 3.38,
-          "pred": 2.52,
+          "pct_error": 3.65,
+          "pred": 2.51,
           "realized": 2.6,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11626,7 +11626,7 @@
         {
           "month": "2017-08",
           "error": -0.03,
-          "pct_error": -1.42,
+          "pct_error": -1.15,
           "pred": 2.54,
           "realized": 2.51,
           "inside_68": 1.0,
@@ -11634,8 +11634,8 @@
         },
         {
           "month": "2017-09",
-          "error": -0.04,
-          "pct_error": -1.53,
+          "error": -0.03,
+          "pct_error": -1.28,
           "pred": 2.59,
           "realized": 2.55,
           "inside_68": 1.0,
@@ -11643,8 +11643,8 @@
         },
         {
           "month": "2017-10",
-          "error": 0.02,
-          "pct_error": 0.97,
+          "error": 0.03,
+          "pct_error": 1.16,
           "pred": 2.46,
           "realized": 2.49,
           "inside_68": 1.0,
@@ -11653,7 +11653,7 @@
         {
           "month": "2017-11",
           "error": -0.06,
-          "pct_error": -2.38,
+          "pct_error": -2.19,
           "pred": 2.6,
           "realized": 2.54,
           "inside_68": 1.0,
@@ -11662,16 +11662,16 @@
         {
           "month": "2017-12",
           "error": -0.01,
-          "pct_error": -0.59,
-          "pred": 2.62,
+          "pct_error": -0.39,
+          "pred": 2.61,
           "realized": 2.6,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-01",
-          "error": -0.17,
-          "pct_error": -6.57,
+          "error": -0.16,
+          "pct_error": -6.38,
           "pred": 2.75,
           "realized": 2.58,
           "inside_68": 1.0,
@@ -11680,7 +11680,7 @@
         {
           "month": "2018-02",
           "error": 0.01,
-          "pct_error": 0.41,
+          "pct_error": 0.59,
           "pred": 2.72,
           "realized": 2.73,
           "inside_68": 1.0,
@@ -11689,7 +11689,7 @@
         {
           "month": "2018-03",
           "error": 0.13,
-          "pct_error": 4.93,
+          "pct_error": 5.12,
           "pred": 2.74,
           "realized": 2.87,
           "inside_68": 1.0,
@@ -11697,8 +11697,8 @@
         },
         {
           "month": "2018-04",
-          "error": -0.1,
-          "pct_error": -3.46,
+          "error": -0.09,
+          "pct_error": -3.22,
           "pred": 3.0,
           "realized": 2.91,
           "inside_68": 1.0,
@@ -11706,18 +11706,18 @@
         },
         {
           "month": "2018-05",
-          "error": -0.27,
-          "pct_error": -9.27,
-          "pred": 3.12,
+          "error": -0.26,
+          "pct_error": -9.05,
+          "pred": 3.11,
           "realized": 2.85,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-06",
-          "error": -0.16,
-          "pct_error": -5.57,
-          "pred": 3.0,
+          "error": -0.15,
+          "pct_error": -5.34,
+          "pred": 2.99,
           "realized": 2.84,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11725,16 +11725,16 @@
         {
           "month": "2018-07",
           "error": -0.25,
-          "pct_error": -8.93,
-          "pred": 3.09,
+          "pct_error": -8.7,
+          "pred": 3.08,
           "realized": 2.83,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-08",
-          "error": -0.16,
-          "pct_error": -5.67,
+          "error": -0.15,
+          "pct_error": -5.44,
           "pred": 3.03,
           "realized": 2.87,
           "inside_68": 1.0,
@@ -11743,17 +11743,17 @@
         {
           "month": "2018-09",
           "error": -0.37,
-          "pct_error": -13.17,
-          "pred": 3.09,
+          "pct_error": -12.94,
+          "pred": 3.08,
           "realized": 2.72,
           "inside_68": 0.75,
           "inside_95": 1.0
         },
         {
           "month": "2018-10",
-          "error": -0.55,
-          "pct_error": -19.08,
-          "pred": 2.97,
+          "error": -0.54,
+          "pct_error": -18.91,
+          "pred": 2.96,
           "realized": 2.42,
           "inside_68": 0.0,
           "inside_95": 1.0
@@ -11761,7 +11761,7 @@
         {
           "month": "2018-11",
           "error": -0.37,
-          "pct_error": -13.97,
+          "pct_error": -13.79,
           "pred": 2.62,
           "realized": 2.25,
           "inside_68": 0.75,
@@ -11770,7 +11770,7 @@
         {
           "month": "2018-12",
           "error": -0.08,
-          "pct_error": -3.33,
+          "pct_error": -3.13,
           "pred": 2.38,
           "realized": 2.3,
           "inside_68": 1.0,
@@ -11778,8 +11778,8 @@
         },
         {
           "month": "2019-01",
-          "error": 0.06,
-          "pct_error": 2.73,
+          "error": 0.07,
+          "pct_error": 2.94,
           "pred": 2.45,
           "realized": 2.52,
           "inside_68": 1.0,
@@ -11787,8 +11787,8 @@
         },
         {
           "month": "2019-02",
-          "error": 0.23,
-          "pct_error": 10.14,
+          "error": 0.24,
+          "pct_error": 10.34,
           "pred": 2.54,
           "realized": 2.78,
           "inside_68": 1.0,
@@ -11796,8 +11796,8 @@
         },
         {
           "month": "2019-03",
-          "error": 0.25,
-          "pct_error": 10.04,
+          "error": 0.26,
+          "pct_error": 10.23,
           "pred": 2.62,
           "realized": 2.88,
           "inside_68": 1.0,
@@ -11805,26 +11805,26 @@
         },
         {
           "month": "2019-04",
-          "error": -0.21,
-          "pct_error": -7.43,
-          "pred": 2.95,
+          "error": -0.2,
+          "pct_error": -7.19,
+          "pred": 2.94,
           "realized": 2.74,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-05",
-          "error": -0.14,
-          "pct_error": -4.89,
-          "pred": 2.89,
+          "error": -0.13,
+          "pct_error": -4.66,
+          "pred": 2.88,
           "realized": 2.75,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-06",
-          "error": -0.05,
-          "pct_error": -1.81,
+          "error": -0.04,
+          "pct_error": -1.57,
           "pred": 2.7,
           "realized": 2.66,
           "inside_68": 1.0,
@@ -11832,44 +11832,44 @@
         },
         {
           "month": "2019-07",
-          "error": -0.22,
-          "pct_error": -8.03,
-          "pred": 2.8,
+          "error": -0.21,
+          "pct_error": -7.79,
+          "pred": 2.79,
           "realized": 2.58,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-08",
-          "error": -0.08,
-          "pct_error": -3.01,
-          "pred": 2.72,
+          "error": -0.07,
+          "pct_error": -2.76,
+          "pred": 2.71,
           "realized": 2.64,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-09",
-          "error": -0.19,
-          "pct_error": -7.38,
-          "pred": 2.79,
+          "error": -0.18,
+          "pct_error": -7.13,
+          "pred": 2.78,
           "realized": 2.6,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-10",
-          "error": 0.03,
-          "pct_error": 1.27,
-          "pred": 2.52,
+          "error": 0.04,
+          "pct_error": 1.46,
+          "pred": 2.51,
           "realized": 2.55,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-11",
-          "error": -0.04,
-          "pct_error": -1.44,
+          "error": -0.03,
+          "pct_error": -1.25,
           "pred": 2.6,
           "realized": 2.56,
           "inside_68": 1.0,
@@ -11878,17 +11878,17 @@
         {
           "month": "2019-12",
           "error": -0.2,
-          "pct_error": -7.87,
-          "pred": 2.66,
+          "pct_error": -7.68,
+          "pred": 2.65,
           "realized": 2.45,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-01",
-          "error": -0.34,
-          "pct_error": -13.17,
-          "pred": 2.63,
+          "error": -0.33,
+          "pct_error": -12.98,
+          "pred": 2.62,
           "realized": 2.29,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11896,7 +11896,7 @@
         {
           "month": "2020-02",
           "error": -0.54,
-          "pct_error": -22.24,
+          "pct_error": -22.05,
           "pred": 2.44,
           "realized": 1.9,
           "inside_68": 0.25,
@@ -11905,7 +11905,7 @@
         {
           "month": "2020-03",
           "error": -0.09,
-          "pct_error": -3.32,
+          "pct_error": -3.12,
           "pred": 1.94,
           "realized": 1.85,
           "inside_68": 0.8,
@@ -11914,7 +11914,7 @@
         {
           "month": "2020-04",
           "error": 0.12,
-          "pct_error": 6.67,
+          "pct_error": 7.01,
           "pred": 1.94,
           "realized": 2.06,
           "inside_68": 1.0,
@@ -11922,26 +11922,26 @@
         },
         {
           "month": "2020-05",
-          "error": 0.14,
-          "pct_error": 7.81,
-          "pred": 2.04,
+          "error": 0.15,
+          "pct_error": 8.14,
+          "pred": 2.03,
           "realized": 2.18,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-06",
-          "error": -0.13,
-          "pct_error": -6.04,
-          "pred": 2.3,
+          "error": -0.12,
+          "pct_error": -5.74,
+          "pred": 2.29,
           "realized": 2.17,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-07",
-          "error": -0.17,
-          "pct_error": -7.7,
+          "error": -0.16,
+          "pct_error": -7.41,
           "pred": 2.36,
           "realized": 2.2,
           "inside_68": 1.0,
@@ -11950,7 +11950,7 @@
         {
           "month": "2020-08",
           "error": -0.24,
-          "pct_error": -11.15,
+          "pct_error": -10.86,
           "pred": 2.4,
           "realized": 2.16,
           "inside_68": 1.0,
@@ -11959,8 +11959,8 @@
         {
           "month": "2020-09",
           "error": -0.22,
-          "pct_error": -10.2,
-          "pred": 2.33,
+          "pct_error": -9.91,
+          "pred": 2.32,
           "realized": 2.11,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -11968,16 +11968,16 @@
         {
           "month": "2020-10",
           "error": 0.01,
-          "pct_error": 0.42,
-          "pred": 2.16,
+          "pct_error": 0.64,
+          "pred": 2.15,
           "realized": 2.16,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-11",
-          "error": 0.11,
-          "pct_error": 5.38,
+          "error": 0.12,
+          "pct_error": 5.6,
           "pred": 2.2,
           "realized": 2.32,
           "inside_68": 1.0,
@@ -11986,17 +11986,17 @@
         {
           "month": "2020-12",
           "error": 0.16,
-          "pct_error": 7.06,
-          "pred": 2.35,
+          "pct_error": 7.27,
+          "pred": 2.34,
           "realized": 2.5,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-01",
-          "error": 0.35,
-          "pct_error": 15.02,
-          "pred": 2.45,
+          "error": 0.36,
+          "pct_error": 15.23,
+          "pred": 2.44,
           "realized": 2.8,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12004,7 +12004,7 @@
         {
           "month": "2021-02",
           "error": 0.23,
-          "pct_error": 9.31,
+          "pct_error": 9.5,
           "pred": 2.62,
           "realized": 2.85,
           "inside_68": 1.0,
@@ -12012,8 +12012,8 @@
         },
         {
           "month": "2021-03",
-          "error": 0.21,
-          "pct_error": 7.48,
+          "error": 0.22,
+          "pct_error": 7.65,
           "pred": 2.74,
           "realized": 2.95,
           "inside_68": 1.0,
@@ -12021,8 +12021,8 @@
         },
         {
           "month": "2021-04",
-          "error": 0.17,
-          "pct_error": 6.06,
+          "error": 0.18,
+          "pct_error": 6.29,
           "pred": 2.87,
           "realized": 3.05,
           "inside_68": 1.0,
@@ -12031,7 +12031,7 @@
         {
           "month": "2021-05",
           "error": 0.14,
-          "pct_error": 4.53,
+          "pct_error": 4.75,
           "pred": 2.99,
           "realized": 3.13,
           "inside_68": 1.0,
@@ -12039,17 +12039,17 @@
         },
         {
           "month": "2021-06",
-          "error": 0.02,
-          "pct_error": 0.78,
-          "pred": 3.14,
+          "error": 0.03,
+          "pct_error": 1.0,
+          "pred": 3.13,
           "realized": 3.16,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-07",
-          "error": 0.02,
-          "pct_error": 0.76,
+          "error": 0.03,
+          "pct_error": 0.97,
           "pred": 3.14,
           "realized": 3.17,
           "inside_68": 1.0,
@@ -12057,18 +12057,18 @@
         },
         {
           "month": "2021-08",
-          "error": 0.22,
-          "pct_error": 7.0,
-          "pred": 3.05,
+          "error": 0.23,
+          "pct_error": 7.21,
+          "pred": 3.04,
           "realized": 3.27,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-09",
-          "error": 0.26,
-          "pct_error": 8.28,
-          "pred": 3.14,
+          "error": 0.27,
+          "pct_error": 8.49,
+          "pred": 3.13,
           "realized": 3.4,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12076,7 +12076,7 @@
         {
           "month": "2021-10",
           "error": 0.14,
-          "pct_error": 4.3,
+          "pct_error": 4.45,
           "pred": 3.19,
           "realized": 3.33,
           "inside_68": 1.0,
@@ -12084,17 +12084,17 @@
         },
         {
           "month": "2021-11",
-          "error": 0.17,
-          "pct_error": 5.03,
-          "pred": 3.13,
+          "error": 0.18,
+          "pct_error": 5.18,
+          "pred": 3.12,
           "realized": 3.3,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-12",
-          "error": 0.5,
-          "pct_error": 15.22,
+          "error": 0.51,
+          "pct_error": 15.37,
           "pred": 2.95,
           "realized": 3.46,
           "inside_68": 0.75,
@@ -12103,7 +12103,7 @@
         {
           "month": "2022-01",
           "error": 0.89,
-          "pct_error": 26.72,
+          "pct_error": 26.87,
           "pred": 3.21,
           "realized": 4.1,
           "inside_68": 0.0,
@@ -12111,8 +12111,8 @@
         },
         {
           "month": "2022-02",
-          "error": 0.62,
-          "pct_error": 17.79,
+          "error": 0.63,
+          "pct_error": 17.94,
           "pred": 3.48,
           "realized": 4.11,
           "inside_68": 0.0,
@@ -12120,9 +12120,9 @@
         },
         {
           "month": "2022-03",
-          "error": 0.51,
-          "pct_error": 11.99,
-          "pred": 3.89,
+          "error": 0.52,
+          "pct_error": 12.11,
+          "pred": 3.88,
           "realized": 4.4,
           "inside_68": 0.5,
           "inside_95": 1.0
@@ -12130,17 +12130,17 @@
         {
           "month": "2022-04",
           "error": 0.99,
-          "pct_error": 24.04,
-          "pred": 3.88,
+          "pct_error": 24.21,
+          "pred": 3.87,
           "realized": 4.87,
           "inside_68": 0.0,
           "inside_95": 0.5
         },
         {
           "month": "2022-05",
-          "error": 0.56,
-          "pct_error": 12.85,
-          "pred": 4.06,
+          "error": 0.57,
+          "pct_error": 13.01,
+          "pred": 4.05,
           "realized": 4.62,
           "inside_68": 0.6,
           "inside_95": 1.0
@@ -12148,7 +12148,7 @@
         {
           "month": "2022-06",
           "error": -0.17,
-          "pct_error": -3.49,
+          "pct_error": -3.35,
           "pred": 4.18,
           "realized": 4.01,
           "inside_68": 1.0,
@@ -12156,18 +12156,18 @@
         },
         {
           "month": "2022-07",
-          "error": -0.15,
-          "pct_error": -3.21,
-          "pred": 3.88,
+          "error": -0.14,
+          "pct_error": -3.05,
+          "pred": 3.87,
           "realized": 3.73,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-08",
-          "error": 0.15,
-          "pct_error": 3.83,
-          "pred": 3.66,
+          "error": 0.16,
+          "pct_error": 4.0,
+          "pred": 3.65,
           "realized": 3.81,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12175,8 +12175,8 @@
         {
           "month": "2022-09",
           "error": 0.28,
-          "pct_error": 7.46,
-          "pred": 3.46,
+          "pct_error": 7.64,
+          "pred": 3.45,
           "realized": 3.74,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12184,17 +12184,17 @@
         {
           "month": "2022-10",
           "error": -0.04,
-          "pct_error": -1.11,
-          "pred": 3.32,
+          "pct_error": -0.97,
+          "pred": 3.31,
           "realized": 3.27,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-11",
-          "error": 0.03,
-          "pct_error": 1.06,
-          "pred": 3.27,
+          "error": 0.04,
+          "pct_error": 1.2,
+          "pred": 3.26,
           "realized": 3.3,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12202,8 +12202,8 @@
         {
           "month": "2022-12",
           "error": 0.34,
-          "pct_error": 10.4,
-          "pred": 3.09,
+          "pct_error": 10.56,
+          "pred": 3.08,
           "realized": 3.43,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12211,7 +12211,7 @@
         {
           "month": "2023-01",
           "error": 0.25,
-          "pct_error": 7.34,
+          "pct_error": 7.49,
           "pred": 3.16,
           "realized": 3.41,
           "inside_68": 1.0,
@@ -12219,8 +12219,8 @@
         },
         {
           "month": "2023-02",
-          "error": 0.5,
-          "pct_error": 14.82,
+          "error": 0.51,
+          "pct_error": 14.97,
           "pred": 3.1,
           "realized": 3.6,
           "inside_68": 0.5,
@@ -12229,7 +12229,7 @@
         {
           "month": "2023-03",
           "error": 0.52,
-          "pct_error": 15.17,
+          "pct_error": 15.32,
           "pred": 3.03,
           "realized": 3.55,
           "inside_68": 0.5,
@@ -12237,26 +12237,26 @@
         },
         {
           "month": "2023-04",
-          "error": 0.21,
-          "pct_error": 5.85,
-          "pred": 3.36,
+          "error": 0.22,
+          "pct_error": 6.03,
+          "pred": 3.35,
           "realized": 3.57,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-05",
-          "error": 0.38,
-          "pct_error": 10.66,
-          "pred": 3.18,
+          "error": 0.39,
+          "pct_error": 10.85,
+          "pred": 3.17,
           "realized": 3.56,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-06",
-          "error": 0.71,
-          "pct_error": 19.94,
+          "error": 0.72,
+          "pct_error": 20.13,
           "pred": 3.11,
           "realized": 3.83,
           "inside_68": 0.0,
@@ -12265,7 +12265,7 @@
         {
           "month": "2023-07",
           "error": 0.59,
-          "pct_error": 16.42,
+          "pct_error": 16.6,
           "pred": 3.24,
           "realized": 3.83,
           "inside_68": 0.2,
@@ -12273,8 +12273,8 @@
         },
         {
           "month": "2023-08",
-          "error": 0.26,
-          "pct_error": 6.9,
+          "error": 0.27,
+          "pct_error": 7.07,
           "pred": 3.38,
           "realized": 3.65,
           "inside_68": 1.0,
@@ -12282,17 +12282,17 @@
         },
         {
           "month": "2023-09",
-          "error": -0.18,
-          "pct_error": -4.64,
-          "pred": 3.56,
+          "error": -0.17,
+          "pct_error": -4.46,
+          "pred": 3.55,
           "realized": 3.38,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-10",
-          "error": -0.15,
-          "pct_error": -4.09,
+          "error": -0.14,
+          "pct_error": -3.95,
           "pred": 3.3,
           "realized": 3.15,
           "inside_68": 1.0,
@@ -12300,8 +12300,8 @@
         },
         {
           "month": "2023-11",
-          "error": -0.06,
-          "pct_error": -1.79,
+          "error": -0.05,
+          "pct_error": -1.63,
           "pred": 3.13,
           "realized": 3.07,
           "inside_68": 1.0,
@@ -12309,8 +12309,8 @@
         },
         {
           "month": "2023-12",
-          "error": 0.17,
-          "pct_error": 5.53,
+          "error": 0.18,
+          "pct_error": 5.68,
           "pred": 3.0,
           "realized": 3.17,
           "inside_68": 1.0,
@@ -12319,7 +12319,7 @@
         {
           "month": "2024-01",
           "error": 0.38,
-          "pct_error": 12.22,
+          "pct_error": 12.38,
           "pred": 3.01,
           "realized": 3.39,
           "inside_68": 1.0,
@@ -12327,18 +12327,18 @@
         },
         {
           "month": "2024-02",
-          "error": 0.51,
-          "pct_error": 15.95,
-          "pred": 3.09,
+          "error": 0.52,
+          "pct_error": 16.1,
+          "pred": 3.08,
           "realized": 3.6,
           "inside_68": 0.5,
           "inside_95": 1.0
         },
         {
           "month": "2024-03",
-          "error": 0.44,
-          "pct_error": 12.99,
-          "pred": 3.18,
+          "error": 0.45,
+          "pct_error": 13.14,
+          "pred": 3.17,
           "realized": 3.62,
           "inside_68": 0.5,
           "inside_95": 1.0
@@ -12349,80 +12349,80 @@
           "year": 2012,
           "mae": 0.21,
           "rmse": 0.24,
-          "bias": -0.02,
-          "pct_error": 5.67,
+          "bias": -0.01,
+          "pct_error": 5.66,
           "n": 53
         },
         {
           "year": 2013,
-          "mae": 0.3,
-          "rmse": 0.38,
-          "bias": -0.26,
-          "pct_error": 8.53,
+          "mae": 0.29,
+          "rmse": 0.37,
+          "bias": -0.25,
+          "pct_error": 8.42,
           "n": 52
         },
         {
           "year": 2014,
           "mae": 0.41,
-          "rmse": 0.51,
-          "bias": -0.41,
-          "pct_error": 12.73,
+          "rmse": 0.5,
+          "bias": -0.4,
+          "pct_error": 12.57,
           "n": 52
         },
         {
           "year": 2015,
-          "mae": 0.2,
+          "mae": 0.19,
           "rmse": 0.23,
-          "bias": -0.12,
-          "pct_error": 8.33,
+          "bias": -0.11,
+          "pct_error": 8.22,
           "n": 52
         },
         {
           "year": 2016,
           "mae": 0.19,
           "rmse": 0.22,
-          "bias": -0.14,
-          "pct_error": 8.73,
+          "bias": -0.13,
+          "pct_error": 8.62,
           "n": 52
         },
         {
           "year": 2017,
-          "mae": 0.12,
+          "mae": 0.11,
           "rmse": 0.15,
-          "bias": -0.09,
-          "pct_error": 4.84,
+          "bias": -0.08,
+          "pct_error": 4.7,
           "n": 52
         },
         {
           "year": 2018,
           "mae": 0.23,
           "rmse": 0.27,
-          "bias": -0.2,
-          "pct_error": 8.33,
+          "bias": -0.19,
+          "pct_error": 8.2,
           "n": 53
         },
         {
           "year": 2019,
           "mae": 0.15,
           "rmse": 0.18,
-          "bias": -0.06,
-          "pct_error": 5.77,
+          "bias": -0.05,
+          "pct_error": 5.69,
           "n": 52
         },
         {
           "year": 2020,
           "mae": 0.2,
           "rmse": 0.25,
-          "bias": -0.1,
-          "pct_error": 9.22,
+          "bias": -0.09,
+          "pct_error": 9.15,
           "n": 52
         },
         {
           "year": 2021,
           "mae": 0.21,
           "rmse": 0.25,
-          "bias": 0.2,
-          "pct_error": 7.06,
+          "bias": 0.21,
+          "pct_error": 7.22,
           "n": 52
         },
         {
@@ -12430,15 +12430,15 @@
           "mae": 0.42,
           "rmse": 0.53,
           "bias": 0.34,
-          "pct_error": 10.98,
+          "pct_error": 11.05,
           "n": 52
         },
         {
           "year": 2023,
-          "mae": 0.33,
-          "rmse": 0.39,
+          "mae": 0.34,
+          "rmse": 0.4,
           "bias": 0.27,
-          "pct_error": 9.45,
+          "pct_error": 9.54,
           "n": 52
         },
         {
@@ -12446,7 +12446,7 @@
           "mae": 0.44,
           "rmse": 0.45,
           "bias": 0.44,
-          "pct_error": 13.6,
+          "pct_error": 13.76,
           "n": 13
         }
       ]
@@ -12474,7 +12474,7 @@
         {
           "month": "2012-01",
           "error": 0.21,
-          "pct_error": 6.13,
+          "pct_error": 6.29,
           "pred": 3.69,
           "realized": 3.9,
           "inside_68": 1.0,
@@ -12482,8 +12482,8 @@
         },
         {
           "month": "2012-02",
-          "error": -0.05,
-          "pct_error": -1.25,
+          "error": -0.04,
+          "pct_error": -1.1,
           "pred": 3.78,
           "realized": 3.73,
           "inside_68": 1.0,
@@ -12492,8 +12492,8 @@
         {
           "month": "2012-03",
           "error": -0.36,
-          "pct_error": -9.33,
-          "pred": 3.9,
+          "pct_error": -9.2,
+          "pred": 3.89,
           "realized": 3.54,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12501,52 +12501,52 @@
         {
           "month": "2012-04",
           "error": -0.55,
-          "pct_error": -14.16,
-          "pred": 3.99,
+          "pct_error": -13.98,
+          "pred": 3.98,
           "realized": 3.44,
           "inside_68": 0.8,
           "inside_95": 1.0
         },
         {
           "month": "2012-05",
-          "error": -0.02,
-          "pct_error": -0.37,
-          "pred": 3.74,
+          "error": -0.01,
+          "pct_error": -0.19,
+          "pred": 3.73,
           "realized": 3.72,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-06",
-          "error": 0.41,
-          "pct_error": 11.63,
-          "pred": 3.44,
+          "error": 0.42,
+          "pct_error": 11.82,
+          "pred": 3.43,
           "realized": 3.85,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-07",
-          "error": 0.18,
-          "pct_error": 5.31,
-          "pred": 3.57,
+          "error": 0.19,
+          "pct_error": 5.51,
+          "pred": 3.56,
           "realized": 3.75,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-08",
-          "error": -0.29,
-          "pct_error": -7.68,
-          "pred": 3.74,
+          "error": -0.28,
+          "pct_error": -7.5,
+          "pred": 3.73,
           "realized": 3.45,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-09",
-          "error": -0.46,
-          "pct_error": -11.92,
+          "error": -0.45,
+          "pct_error": -11.74,
           "pred": 3.77,
           "realized": 3.31,
           "inside_68": 1.0,
@@ -12554,9 +12554,9 @@
         },
         {
           "month": "2012-10",
-          "error": -0.14,
-          "pct_error": -3.55,
-          "pred": 3.45,
+          "error": -0.13,
+          "pct_error": -3.42,
+          "pred": 3.44,
           "realized": 3.31,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12564,7 +12564,7 @@
         {
           "month": "2012-11",
           "error": 0.28,
-          "pct_error": 8.04,
+          "pct_error": 8.19,
           "pred": 3.39,
           "realized": 3.67,
           "inside_68": 1.0,
@@ -12572,9 +12572,9 @@
         },
         {
           "month": "2012-12",
-          "error": 0.27,
-          "pct_error": 8.17,
-          "pred": 3.43,
+          "error": 0.28,
+          "pct_error": 8.32,
+          "pred": 3.42,
           "realized": 3.7,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12582,7 +12582,7 @@
         {
           "month": "2013-01",
           "error": -0.03,
-          "pct_error": -0.97,
+          "pct_error": -0.81,
           "pred": 3.58,
           "realized": 3.55,
           "inside_68": 1.0,
@@ -12591,17 +12591,17 @@
         {
           "month": "2013-02",
           "error": 0.01,
-          "pct_error": 0.19,
-          "pred": 3.61,
+          "pct_error": 0.34,
+          "pred": 3.6,
           "realized": 3.61,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-03",
-          "error": 0.1,
-          "pct_error": 2.71,
-          "pred": 3.53,
+          "error": 0.11,
+          "pct_error": 2.84,
+          "pred": 3.52,
           "realized": 3.63,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12609,7 +12609,7 @@
         {
           "month": "2013-04",
           "error": -0.1,
-          "pct_error": -2.85,
+          "pct_error": -2.66,
           "pred": 3.69,
           "realized": 3.59,
           "inside_68": 1.0,
@@ -12618,8 +12618,8 @@
         {
           "month": "2013-05",
           "error": -0.19,
-          "pct_error": -5.31,
-          "pred": 3.77,
+          "pct_error": -5.12,
+          "pred": 3.76,
           "realized": 3.57,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12627,8 +12627,8 @@
         {
           "month": "2013-06",
           "error": -0.2,
-          "pct_error": -5.59,
-          "pred": 3.76,
+          "pct_error": -5.4,
+          "pred": 3.75,
           "realized": 3.56,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12636,26 +12636,26 @@
         {
           "month": "2013-07",
           "error": -0.57,
-          "pct_error": -15.92,
+          "pct_error": -15.73,
           "pred": 3.93,
           "realized": 3.36,
-          "inside_68": 0.4,
+          "inside_68": 0.6,
           "inside_95": 1.0
         },
         {
           "month": "2013-08",
           "error": -0.75,
-          "pct_error": -21.07,
-          "pred": 4.0,
+          "pct_error": -20.87,
+          "pred": 3.99,
           "realized": 3.24,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-09",
-          "error": -0.7,
-          "pct_error": -19.79,
-          "pred": 3.98,
+          "error": -0.69,
+          "pct_error": -19.59,
+          "pred": 3.97,
           "realized": 3.28,
           "inside_68": 0.2,
           "inside_95": 1.0
@@ -12663,7 +12663,7 @@
         {
           "month": "2013-10",
           "error": -0.4,
-          "pct_error": -11.99,
+          "pct_error": -11.83,
           "pred": 3.71,
           "realized": 3.31,
           "inside_68": 1.0,
@@ -12671,8 +12671,8 @@
         },
         {
           "month": "2013-11",
-          "error": -0.21,
-          "pct_error": -6.38,
+          "error": -0.2,
+          "pct_error": -6.22,
           "pred": 3.56,
           "realized": 3.36,
           "inside_68": 1.0,
@@ -12680,9 +12680,9 @@
         },
         {
           "month": "2013-12",
-          "error": -0.1,
-          "pct_error": -2.94,
-          "pred": 3.63,
+          "error": -0.09,
+          "pct_error": -2.78,
+          "pred": 3.62,
           "realized": 3.53,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12690,7 +12690,7 @@
         {
           "month": "2014-01",
           "error": 0.13,
-          "pct_error": 3.87,
+          "pct_error": 4.02,
           "pred": 3.53,
           "realized": 3.66,
           "inside_68": 1.0,
@@ -12699,8 +12699,8 @@
         {
           "month": "2014-02",
           "error": 0.02,
-          "pct_error": 0.48,
-          "pred": 3.66,
+          "pct_error": 0.64,
+          "pred": 3.65,
           "realized": 3.67,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12708,7 +12708,7 @@
         {
           "month": "2014-03",
           "error": 0.01,
-          "pct_error": 0.24,
+          "pct_error": 0.38,
           "pred": 3.68,
           "realized": 3.69,
           "inside_68": 1.0,
@@ -12717,7 +12717,7 @@
         {
           "month": "2014-04",
           "error": -0.28,
-          "pct_error": -7.73,
+          "pct_error": -7.54,
           "pred": 3.89,
           "realized": 3.61,
           "inside_68": 1.0,
@@ -12725,9 +12725,9 @@
         },
         {
           "month": "2014-05",
-          "error": -0.39,
-          "pct_error": -10.62,
-          "pred": 3.88,
+          "error": -0.38,
+          "pct_error": -10.44,
+          "pred": 3.87,
           "realized": 3.49,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12735,8 +12735,8 @@
         {
           "month": "2014-06",
           "error": -0.55,
-          "pct_error": -15.02,
-          "pred": 3.96,
+          "pct_error": -14.83,
+          "pred": 3.95,
           "realized": 3.41,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12744,25 +12744,25 @@
         {
           "month": "2014-07",
           "error": -0.72,
-          "pct_error": -20.1,
-          "pred": 3.9,
+          "pct_error": -19.91,
+          "pred": 3.89,
           "realized": 3.17,
-          "inside_68": 0.0,
+          "inside_68": 0.25,
           "inside_95": 1.0
         },
         {
           "month": "2014-08",
-          "error": -0.83,
-          "pct_error": -23.79,
-          "pred": 3.74,
+          "error": -0.82,
+          "pct_error": -23.59,
+          "pred": 3.73,
           "realized": 2.91,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-09",
-          "error": -1.13,
-          "pct_error": -33.23,
+          "error": -1.12,
+          "pct_error": -33.03,
           "pred": 3.67,
           "realized": 2.54,
           "inside_68": 0.0,
@@ -12771,25 +12771,25 @@
         {
           "month": "2014-10",
           "error": -1.16,
-          "pct_error": -36.72,
-          "pred": 3.28,
+          "pct_error": -36.56,
+          "pred": 3.27,
           "realized": 2.12,
           "inside_68": 0.0,
           "inside_95": 0.0
         },
         {
           "month": "2014-11",
-          "error": -0.89,
-          "pct_error": -30.47,
-          "pred": 3.11,
+          "error": -0.88,
+          "pct_error": -30.3,
+          "pred": 3.1,
           "realized": 2.22,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-12",
-          "error": -0.21,
-          "pct_error": -7.88,
+          "error": -0.2,
+          "pct_error": -7.69,
           "pred": 2.67,
           "realized": 2.46,
           "inside_68": 1.0,
@@ -12797,17 +12797,17 @@
         },
         {
           "month": "2015-01",
-          "error": 0.08,
-          "pct_error": 3.98,
-          "pred": 2.39,
+          "error": 0.09,
+          "pct_error": 4.2,
+          "pred": 2.38,
           "realized": 2.47,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-02",
-          "error": 0.21,
-          "pct_error": 9.61,
+          "error": 0.22,
+          "pct_error": 9.83,
           "pred": 2.5,
           "realized": 2.72,
           "inside_68": 1.0,
@@ -12815,9 +12815,9 @@
         },
         {
           "month": "2015-03",
-          "error": 0.35,
-          "pct_error": 14.34,
-          "pred": 2.45,
+          "error": 0.36,
+          "pct_error": 14.53,
+          "pred": 2.44,
           "realized": 2.8,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12825,34 +12825,34 @@
         {
           "month": "2015-04",
           "error": 0.02,
-          "pct_error": 0.79,
-          "pred": 2.78,
+          "pct_error": 1.05,
+          "pred": 2.77,
           "realized": 2.79,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-05",
-          "error": -0.2,
-          "pct_error": -7.4,
-          "pred": 2.87,
+          "error": -0.19,
+          "pct_error": -7.16,
+          "pred": 2.86,
           "realized": 2.67,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-06",
-          "error": -0.46,
-          "pct_error": -16.24,
-          "pred": 2.85,
+          "error": -0.45,
+          "pct_error": -16.01,
+          "pred": 2.84,
           "realized": 2.39,
-          "inside_68": 0.8,
+          "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-07",
           "error": -0.34,
-          "pct_error": -12.23,
+          "pct_error": -12.0,
           "pred": 2.63,
           "realized": 2.29,
           "inside_68": 1.0,
@@ -12860,9 +12860,9 @@
         },
         {
           "month": "2015-08",
-          "error": -0.32,
-          "pct_error": -12.2,
-          "pred": 2.48,
+          "error": -0.31,
+          "pct_error": -11.96,
+          "pred": 2.47,
           "realized": 2.16,
           "inside_68": 0.8,
           "inside_95": 1.0
@@ -12870,8 +12870,8 @@
         {
           "month": "2015-09",
           "error": -0.46,
-          "pct_error": -19.55,
-          "pred": 2.5,
+          "pct_error": -19.28,
+          "pred": 2.49,
           "realized": 2.04,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12879,16 +12879,16 @@
         {
           "month": "2015-10",
           "error": -0.41,
-          "pct_error": -17.94,
-          "pred": 2.36,
+          "pct_error": -17.73,
+          "pred": 2.35,
           "realized": 1.95,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-11",
-          "error": -0.53,
-          "pct_error": -24.54,
+          "error": -0.52,
+          "pct_error": -24.32,
           "pred": 2.29,
           "realized": 1.76,
           "inside_68": 0.2,
@@ -12896,9 +12896,9 @@
         },
         {
           "month": "2015-12",
-          "error": -0.16,
-          "pct_error": -7.78,
-          "pred": 2.13,
+          "error": -0.15,
+          "pct_error": -7.55,
+          "pred": 2.12,
           "realized": 1.97,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12906,7 +12906,7 @@
         {
           "month": "2016-01",
           "error": 0.1,
-          "pct_error": 5.2,
+          "pct_error": 5.44,
           "pred": 2.01,
           "realized": 2.11,
           "inside_68": 1.0,
@@ -12915,8 +12915,8 @@
         {
           "month": "2016-02",
           "error": 0.24,
-          "pct_error": 13.61,
-          "pred": 2.03,
+          "pct_error": 13.87,
+          "pred": 2.02,
           "realized": 2.27,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12924,7 +12924,7 @@
         {
           "month": "2016-03",
           "error": 0.18,
-          "pct_error": 8.99,
+          "pct_error": 9.23,
           "pred": 2.19,
           "realized": 2.37,
           "inside_68": 1.0,
@@ -12933,7 +12933,7 @@
         {
           "month": "2016-04",
           "error": -0.14,
-          "pct_error": -6.79,
+          "pct_error": -6.49,
           "pred": 2.38,
           "realized": 2.24,
           "inside_68": 1.0,
@@ -12941,18 +12941,18 @@
         },
         {
           "month": "2016-05",
-          "error": -0.36,
-          "pct_error": -15.78,
-          "pred": 2.54,
+          "error": -0.35,
+          "pct_error": -15.5,
+          "pred": 2.53,
           "realized": 2.18,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-06",
-          "error": -0.37,
-          "pct_error": -15.57,
-          "pred": 2.59,
+          "error": -0.36,
+          "pct_error": -15.3,
+          "pred": 2.58,
           "realized": 2.22,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12960,17 +12960,17 @@
         {
           "month": "2016-07",
           "error": -0.26,
-          "pct_error": -11.68,
-          "pred": 2.52,
+          "pct_error": -11.39,
+          "pred": 2.51,
           "realized": 2.25,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-08",
-          "error": -0.3,
-          "pct_error": -13.72,
-          "pred": 2.49,
+          "error": -0.29,
+          "pct_error": -13.43,
+          "pred": 2.48,
           "realized": 2.19,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12978,17 +12978,17 @@
         {
           "month": "2016-09",
           "error": -0.24,
-          "pct_error": -10.99,
-          "pred": 2.5,
+          "pct_error": -10.7,
+          "pred": 2.49,
           "realized": 2.25,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-10",
-          "error": -0.08,
-          "pct_error": -3.4,
-          "pred": 2.43,
+          "error": -0.07,
+          "pct_error": -3.19,
+          "pred": 2.42,
           "realized": 2.35,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -12996,7 +12996,7 @@
         {
           "month": "2016-11",
           "error": -0.04,
-          "pct_error": -1.84,
+          "pct_error": -1.63,
           "pred": 2.34,
           "realized": 2.3,
           "inside_68": 1.0,
@@ -13004,8 +13004,8 @@
         },
         {
           "month": "2016-12",
-          "error": -0.2,
-          "pct_error": -8.84,
+          "error": -0.19,
+          "pct_error": -8.63,
           "pred": 2.52,
           "realized": 2.33,
           "inside_68": 1.0,
@@ -13013,8 +13013,8 @@
         },
         {
           "month": "2017-01",
-          "error": -0.11,
-          "pct_error": -4.59,
+          "error": -0.1,
+          "pct_error": -4.39,
           "pred": 2.52,
           "realized": 2.42,
           "inside_68": 1.0,
@@ -13022,8 +13022,8 @@
         },
         {
           "month": "2017-02",
-          "error": -0.14,
-          "pct_error": -5.97,
+          "error": -0.13,
+          "pct_error": -5.76,
           "pred": 2.52,
           "realized": 2.39,
           "inside_68": 1.0,
@@ -13032,25 +13032,25 @@
         {
           "month": "2017-03",
           "error": -0.08,
-          "pct_error": -3.45,
-          "pred": 2.43,
+          "pct_error": -3.25,
+          "pred": 2.42,
           "realized": 2.35,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-04",
-          "error": -0.36,
-          "pct_error": -14.96,
-          "pred": 2.65,
+          "error": -0.35,
+          "pct_error": -14.7,
+          "pred": 2.64,
           "realized": 2.29,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-05",
-          "error": -0.21,
-          "pct_error": -8.72,
+          "error": -0.2,
+          "pct_error": -8.45,
           "pred": 2.58,
           "realized": 2.37,
           "inside_68": 1.0,
@@ -13058,17 +13058,17 @@
         },
         {
           "month": "2017-06",
-          "error": 0.16,
-          "pct_error": 6.8,
-          "pred": 2.49,
+          "error": 0.17,
+          "pct_error": 7.07,
+          "pred": 2.48,
           "realized": 2.65,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-07",
-          "error": -0.02,
-          "pct_error": -0.75,
+          "error": -0.01,
+          "pct_error": -0.47,
           "pred": 2.52,
           "realized": 2.5,
           "inside_68": 1.0,
@@ -13077,16 +13077,16 @@
         {
           "month": "2017-08",
           "error": 0.02,
-          "pct_error": 0.65,
-          "pred": 2.55,
+          "pct_error": 0.92,
+          "pred": 2.54,
           "realized": 2.56,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-09",
-          "error": -0.13,
-          "pct_error": -4.77,
+          "error": -0.12,
+          "pct_error": -4.52,
           "pred": 2.6,
           "realized": 2.48,
           "inside_68": 1.0,
@@ -13095,16 +13095,16 @@
         {
           "month": "2017-10",
           "error": 0.09,
-          "pct_error": 3.46,
-          "pred": 2.47,
+          "pct_error": 3.65,
+          "pred": 2.46,
           "realized": 2.55,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-11",
-          "error": -0.02,
-          "pct_error": -0.69,
+          "error": -0.01,
+          "pct_error": -0.5,
           "pred": 2.6,
           "realized": 2.59,
           "inside_68": 1.0,
@@ -13113,17 +13113,17 @@
         {
           "month": "2017-12",
           "error": -0.02,
-          "pct_error": -0.99,
-          "pred": 2.62,
+          "pct_error": -0.8,
+          "pred": 2.61,
           "realized": 2.59,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-01",
-          "error": 0.01,
-          "pct_error": 0.4,
-          "pred": 2.75,
+          "error": 0.02,
+          "pct_error": 0.59,
+          "pred": 2.74,
           "realized": 2.76,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13131,25 +13131,25 @@
         {
           "month": "2018-02",
           "error": 0.19,
-          "pct_error": 7.18,
-          "pred": 2.72,
+          "pct_error": 7.37,
+          "pred": 2.71,
           "realized": 2.9,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-03",
-          "error": 0.15,
-          "pct_error": 5.96,
-          "pred": 2.74,
+          "error": 0.16,
+          "pct_error": 6.15,
+          "pred": 2.73,
           "realized": 2.89,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-04",
-          "error": -0.15,
-          "pct_error": -5.26,
+          "error": -0.14,
+          "pct_error": -5.02,
           "pred": 2.99,
           "realized": 2.85,
           "inside_68": 1.0,
@@ -13158,8 +13158,8 @@
         {
           "month": "2018-05",
           "error": -0.27,
-          "pct_error": -9.48,
-          "pred": 3.11,
+          "pct_error": -9.26,
+          "pred": 3.1,
           "realized": 2.84,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13167,8 +13167,8 @@
         {
           "month": "2018-06",
           "error": -0.15,
-          "pct_error": -5.34,
-          "pred": 2.99,
+          "pct_error": -5.11,
+          "pred": 2.98,
           "realized": 2.84,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13176,7 +13176,7 @@
         {
           "month": "2018-07",
           "error": -0.19,
-          "pct_error": -6.83,
+          "pct_error": -6.6,
           "pred": 3.05,
           "realized": 2.86,
           "inside_68": 1.0,
@@ -13184,8 +13184,8 @@
         },
         {
           "month": "2018-08",
-          "error": -0.38,
-          "pct_error": -13.3,
+          "error": -0.37,
+          "pct_error": -13.06,
           "pred": 3.02,
           "realized": 2.65,
           "inside_68": 1.0,
@@ -13194,7 +13194,7 @@
         {
           "month": "2018-09",
           "error": -0.69,
-          "pct_error": -24.46,
+          "pct_error": -24.23,
           "pred": 3.08,
           "realized": 2.39,
           "inside_68": 0.0,
@@ -13203,34 +13203,34 @@
         {
           "month": "2018-10",
           "error": -0.71,
-          "pct_error": -24.95,
-          "pred": 2.97,
+          "pct_error": -24.77,
+          "pred": 2.96,
           "realized": 2.25,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-11",
-          "error": -0.32,
-          "pct_error": -11.81,
-          "pred": 2.63,
+          "error": -0.31,
+          "pct_error": -11.63,
+          "pred": 2.62,
           "realized": 2.31,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-12",
-          "error": 0.16,
-          "pct_error": 7.09,
-          "pred": 2.39,
+          "error": 0.17,
+          "pct_error": 7.29,
+          "pred": 2.38,
           "realized": 2.55,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-01",
-          "error": 0.36,
-          "pct_error": 16.12,
+          "error": 0.37,
+          "pct_error": 16.34,
           "pred": 2.46,
           "realized": 2.83,
           "inside_68": 1.0,
@@ -13239,7 +13239,7 @@
         {
           "month": "2019-02",
           "error": 0.31,
-          "pct_error": 13.27,
+          "pct_error": 13.48,
           "pred": 2.55,
           "realized": 2.86,
           "inside_68": 1.0,
@@ -13247,8 +13247,8 @@
         },
         {
           "month": "2019-03",
-          "error": 0.08,
-          "pct_error": 3.37,
+          "error": 0.09,
+          "pct_error": 3.57,
           "pred": 2.63,
           "realized": 2.72,
           "inside_68": 1.0,
@@ -13256,36 +13256,36 @@
         },
         {
           "month": "2019-04",
-          "error": -0.21,
-          "pct_error": -7.39,
-          "pred": 2.95,
+          "error": -0.2,
+          "pct_error": -7.16,
+          "pred": 2.94,
           "realized": 2.74,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-05",
-          "error": -0.27,
-          "pct_error": -9.33,
-          "pred": 2.89,
+          "error": -0.26,
+          "pct_error": -9.1,
+          "pred": 2.88,
           "realized": 2.62,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-06",
-          "error": -0.13,
-          "pct_error": -4.63,
-          "pred": 2.71,
+          "error": -0.12,
+          "pct_error": -4.39,
+          "pred": 2.7,
           "realized": 2.58,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-07",
-          "error": -0.17,
-          "pct_error": -6.15,
-          "pred": 2.8,
+          "error": -0.16,
+          "pct_error": -5.91,
+          "pred": 2.79,
           "realized": 2.63,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13293,8 +13293,8 @@
         {
           "month": "2019-08",
           "error": -0.11,
-          "pct_error": -4.29,
-          "pred": 2.71,
+          "pct_error": -4.05,
+          "pred": 2.7,
           "realized": 2.6,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13302,17 +13302,17 @@
         {
           "month": "2019-09",
           "error": -0.22,
-          "pct_error": -8.62,
-          "pred": 2.78,
+          "pct_error": -8.37,
+          "pred": 2.77,
           "realized": 2.55,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-10",
-          "error": 0.03,
-          "pct_error": 1.19,
-          "pred": 2.52,
+          "error": 0.04,
+          "pct_error": 1.37,
+          "pred": 2.51,
           "realized": 2.55,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13320,8 +13320,8 @@
         {
           "month": "2019-11",
           "error": -0.15,
-          "pct_error": -5.95,
-          "pred": 2.6,
+          "pct_error": -5.77,
+          "pred": 2.59,
           "realized": 2.44,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13329,8 +13329,8 @@
         {
           "month": "2019-12",
           "error": -0.41,
-          "pct_error": -16.23,
-          "pred": 2.65,
+          "pct_error": -16.05,
+          "pred": 2.64,
           "realized": 2.23,
           "inside_68": 0.6,
           "inside_95": 1.0
@@ -13338,7 +13338,7 @@
         {
           "month": "2020-01",
           "error": -0.78,
-          "pct_error": -30.71,
+          "pct_error": -30.52,
           "pred": 2.62,
           "realized": 1.84,
           "inside_68": 0.0,
@@ -13346,9 +13346,9 @@
         },
         {
           "month": "2020-02",
-          "error": -0.58,
-          "pct_error": -23.65,
-          "pred": 2.45,
+          "error": -0.57,
+          "pct_error": -23.45,
+          "pred": 2.44,
           "realized": 1.87,
           "inside_68": 0.25,
           "inside_95": 1.0
@@ -13356,7 +13356,7 @@
         {
           "month": "2020-03",
           "error": 0.11,
-          "pct_error": 5.6,
+          "pct_error": 5.8,
           "pred": 1.97,
           "realized": 2.08,
           "inside_68": 1.0,
@@ -13365,35 +13365,35 @@
         {
           "month": "2020-04",
           "error": 0.15,
-          "pct_error": 8.09,
-          "pred": 2.04,
+          "pct_error": 8.43,
+          "pred": 2.03,
           "realized": 2.18,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-05",
-          "error": 0.1,
-          "pct_error": 5.64,
-          "pred": 2.07,
+          "error": 0.11,
+          "pct_error": 5.97,
+          "pred": 2.06,
           "realized": 2.17,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-06",
-          "error": -0.12,
-          "pct_error": -5.44,
-          "pred": 2.31,
+          "error": -0.11,
+          "pct_error": -5.14,
+          "pred": 2.3,
           "realized": 2.19,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-07",
-          "error": -0.21,
-          "pct_error": -9.64,
-          "pred": 2.37,
+          "error": -0.2,
+          "pct_error": -9.35,
+          "pred": 2.36,
           "realized": 2.16,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13401,7 +13401,7 @@
         {
           "month": "2020-08",
           "error": -0.3,
-          "pct_error": -13.93,
+          "pct_error": -13.64,
           "pred": 2.41,
           "realized": 2.11,
           "inside_68": 1.0,
@@ -13410,8 +13410,8 @@
         {
           "month": "2020-09",
           "error": -0.14,
-          "pct_error": -6.5,
-          "pred": 2.34,
+          "pct_error": -6.21,
+          "pred": 2.33,
           "realized": 2.2,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13419,7 +13419,7 @@
         {
           "month": "2020-10",
           "error": 0.17,
-          "pct_error": 7.89,
+          "pct_error": 8.1,
           "pred": 2.16,
           "realized": 2.33,
           "inside_68": 1.0,
@@ -13427,9 +13427,9 @@
         },
         {
           "month": "2020-11",
-          "error": 0.33,
-          "pct_error": 15.81,
-          "pred": 2.21,
+          "error": 0.34,
+          "pct_error": 16.03,
+          "pred": 2.2,
           "realized": 2.54,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13437,17 +13437,17 @@
         {
           "month": "2020-12",
           "error": 0.49,
-          "pct_error": 22.19,
-          "pred": 2.35,
+          "pct_error": 22.4,
+          "pred": 2.34,
           "realized": 2.84,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-01",
-          "error": 0.41,
-          "pct_error": 17.63,
-          "pred": 2.45,
+          "error": 0.42,
+          "pct_error": 17.83,
+          "pred": 2.44,
           "realized": 2.86,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13455,34 +13455,34 @@
         {
           "month": "2021-02",
           "error": 0.36,
-          "pct_error": 14.4,
-          "pred": 2.62,
+          "pct_error": 14.59,
+          "pred": 2.61,
           "realized": 2.97,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-03",
-          "error": 0.32,
-          "pct_error": 11.41,
-          "pred": 2.74,
+          "error": 0.33,
+          "pct_error": 11.58,
+          "pred": 2.73,
           "realized": 3.06,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-04",
-          "error": 0.26,
-          "pct_error": 9.27,
-          "pred": 2.87,
+          "error": 0.27,
+          "pct_error": 9.49,
+          "pred": 2.86,
           "realized": 3.14,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-05",
-          "error": 0.17,
-          "pct_error": 5.85,
+          "error": 0.18,
+          "pct_error": 6.08,
           "pred": 2.98,
           "realized": 3.16,
           "inside_68": 1.0,
@@ -13491,43 +13491,43 @@
         {
           "month": "2021-06",
           "error": 0.06,
-          "pct_error": 1.83,
-          "pred": 3.12,
+          "pct_error": 2.04,
+          "pred": 3.11,
           "realized": 3.18,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-07",
-          "error": 0.17,
-          "pct_error": 5.45,
-          "pred": 3.12,
+          "error": 0.18,
+          "pct_error": 5.66,
+          "pred": 3.11,
           "realized": 3.29,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-08",
-          "error": 0.36,
-          "pct_error": 11.36,
-          "pred": 3.04,
+          "error": 0.37,
+          "pct_error": 11.57,
+          "pred": 3.03,
           "realized": 3.39,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-09",
-          "error": 0.18,
-          "pct_error": 5.71,
-          "pred": 3.13,
+          "error": 0.19,
+          "pct_error": 5.92,
+          "pred": 3.12,
           "realized": 3.31,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-10",
-          "error": 0.13,
-          "pct_error": 3.97,
+          "error": 0.14,
+          "pct_error": 4.13,
           "pred": 3.17,
           "realized": 3.3,
           "inside_68": 1.0,
@@ -13536,8 +13536,8 @@
         {
           "month": "2021-11",
           "error": 0.39,
-          "pct_error": 11.46,
-          "pred": 3.1,
+          "pct_error": 11.61,
+          "pred": 3.09,
           "realized": 3.49,
           "inside_68": 0.8,
           "inside_95": 1.0
@@ -13545,16 +13545,16 @@
         {
           "month": "2021-12",
           "error": 1.28,
-          "pct_error": 38.58,
-          "pred": 2.95,
+          "pct_error": 38.73,
+          "pred": 2.94,
           "realized": 4.22,
           "inside_68": 0.0,
           "inside_95": 0.25
         },
         {
           "month": "2022-01",
-          "error": 0.93,
-          "pct_error": 28.12,
+          "error": 0.94,
+          "pct_error": 28.27,
           "pred": 3.19,
           "realized": 4.12,
           "inside_68": 0.0,
@@ -13562,26 +13562,26 @@
         },
         {
           "month": "2022-02",
-          "error": 1.07,
-          "pct_error": 30.49,
-          "pred": 3.44,
+          "error": 1.08,
+          "pct_error": 30.64,
+          "pred": 3.43,
           "realized": 4.51,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-03",
-          "error": 1.12,
-          "pct_error": 26.46,
-          "pred": 3.81,
+          "error": 1.13,
+          "pct_error": 26.59,
+          "pred": 3.8,
           "realized": 4.93,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-04",
-          "error": 0.7,
-          "pct_error": 17.13,
+          "error": 0.71,
+          "pct_error": 17.29,
           "pred": 3.85,
           "realized": 4.56,
           "inside_68": 0.5,
@@ -13590,8 +13590,8 @@
         {
           "month": "2022-05",
           "error": -0.02,
-          "pct_error": -0.34,
-          "pred": 4.0,
+          "pct_error": -0.18,
+          "pred": 3.99,
           "realized": 3.98,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13599,7 +13599,7 @@
         {
           "month": "2022-06",
           "error": -0.41,
-          "pct_error": -8.4,
+          "pct_error": -8.25,
           "pred": 4.11,
           "realized": 3.7,
           "inside_68": 1.0,
@@ -13608,17 +13608,17 @@
         {
           "month": "2022-07",
           "error": 0.03,
-          "pct_error": 0.66,
-          "pred": 3.81,
+          "pct_error": 0.81,
+          "pred": 3.8,
           "realized": 3.83,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-08",
-          "error": 0.06,
-          "pct_error": 1.4,
-          "pred": 3.64,
+          "error": 0.07,
+          "pct_error": 1.57,
+          "pred": 3.63,
           "realized": 3.7,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13626,7 +13626,7 @@
         {
           "month": "2022-09",
           "error": -0.23,
-          "pct_error": -6.36,
+          "pct_error": -6.18,
           "pred": 3.44,
           "realized": 3.21,
           "inside_68": 1.0,
@@ -13634,8 +13634,8 @@
         },
         {
           "month": "2022-10",
-          "error": 0.05,
-          "pct_error": 1.48,
+          "error": 0.06,
+          "pct_error": 1.61,
           "pred": 3.28,
           "realized": 3.34,
           "inside_68": 1.0,
@@ -13643,8 +13643,8 @@
         },
         {
           "month": "2022-11",
-          "error": 0.13,
-          "pct_error": 3.7,
+          "error": 0.14,
+          "pct_error": 3.84,
           "pred": 3.25,
           "realized": 3.39,
           "inside_68": 1.0,
@@ -13653,7 +13653,7 @@
         {
           "month": "2022-12",
           "error": 0.33,
-          "pct_error": 10.29,
+          "pct_error": 10.44,
           "pred": 3.09,
           "realized": 3.42,
           "inside_68": 1.0,
@@ -13662,8 +13662,8 @@
         {
           "month": "2023-01",
           "error": 0.44,
-          "pct_error": 13.08,
-          "pred": 3.17,
+          "pct_error": 13.23,
+          "pred": 3.16,
           "realized": 3.6,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13671,7 +13671,7 @@
         {
           "month": "2023-02",
           "error": 0.44,
-          "pct_error": 12.95,
+          "pct_error": 13.1,
           "pred": 3.1,
           "realized": 3.54,
           "inside_68": 1.0,
@@ -13680,7 +13680,7 @@
         {
           "month": "2023-03",
           "error": 0.54,
-          "pct_error": 15.74,
+          "pct_error": 15.88,
           "pred": 3.03,
           "realized": 3.57,
           "inside_68": 0.75,
@@ -13688,8 +13688,8 @@
         },
         {
           "month": "2023-04",
-          "error": 0.2,
-          "pct_error": 5.67,
+          "error": 0.21,
+          "pct_error": 5.86,
           "pred": 3.35,
           "realized": 3.56,
           "inside_68": 1.0,
@@ -13698,16 +13698,16 @@
         {
           "month": "2023-05",
           "error": 0.65,
-          "pct_error": 18.24,
-          "pred": 3.18,
+          "pct_error": 18.43,
+          "pred": 3.17,
           "realized": 3.82,
           "inside_68": 0.2,
           "inside_95": 1.0
         },
         {
           "month": "2023-06",
-          "error": 0.72,
-          "pct_error": 20.27,
+          "error": 0.73,
+          "pct_error": 20.46,
           "pred": 3.11,
           "realized": 3.84,
           "inside_68": 0.0,
@@ -13716,8 +13716,8 @@
         {
           "month": "2023-07",
           "error": 0.38,
-          "pct_error": 10.6,
-          "pred": 3.24,
+          "pct_error": 10.78,
+          "pred": 3.23,
           "realized": 3.61,
           "inside_68": 0.8,
           "inside_95": 1.0
@@ -13725,8 +13725,8 @@
         {
           "month": "2023-08",
           "error": -0.05,
-          "pct_error": -1.39,
-          "pred": 3.37,
+          "pct_error": -1.21,
+          "pred": 3.36,
           "realized": 3.32,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13734,16 +13734,16 @@
         {
           "month": "2023-09",
           "error": -0.39,
-          "pct_error": -10.24,
-          "pred": 3.53,
+          "pct_error": -10.06,
+          "pred": 3.52,
           "realized": 3.13,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-10",
-          "error": -0.2,
-          "pct_error": -5.38,
+          "error": -0.19,
+          "pct_error": -5.24,
           "pred": 3.27,
           "realized": 3.08,
           "inside_68": 1.0,
@@ -13751,9 +13751,9 @@
         },
         {
           "month": "2023-11",
-          "error": 0.08,
-          "pct_error": 2.55,
-          "pred": 3.13,
+          "error": 0.09,
+          "pct_error": 2.7,
+          "pred": 3.12,
           "realized": 3.21,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13761,8 +13761,8 @@
         {
           "month": "2023-12",
           "error": 0.42,
-          "pct_error": 13.42,
-          "pred": 3.01,
+          "pct_error": 13.58,
+          "pred": 3.0,
           "realized": 3.43,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13770,17 +13770,17 @@
         {
           "month": "2024-01",
           "error": 0.6,
-          "pct_error": 19.39,
-          "pred": 3.02,
+          "pct_error": 19.55,
+          "pred": 3.01,
           "realized": 3.61,
           "inside_68": 0.4,
           "inside_95": 1.0
         },
         {
           "month": "2024-02",
-          "error": 0.53,
-          "pct_error": 16.76,
-          "pred": 3.08,
+          "error": 0.54,
+          "pct_error": 16.92,
+          "pred": 3.07,
           "realized": 3.61,
           "inside_68": 0.67,
           "inside_95": 1.0
@@ -13791,32 +13791,32 @@
           "year": 2012,
           "mae": 0.28,
           "rmse": 0.32,
-          "bias": -0.04,
-          "pct_error": 7.72,
+          "bias": -0.03,
+          "pct_error": 7.73,
           "n": 53
         },
         {
           "year": 2013,
           "mae": 0.3,
           "rmse": 0.39,
-          "bias": -0.27,
-          "pct_error": 8.5,
+          "bias": -0.26,
+          "pct_error": 8.38,
           "n": 52
         },
         {
           "year": 2014,
           "mae": 0.53,
           "rmse": 0.66,
-          "bias": -0.5,
-          "pct_error": 15.9,
+          "bias": -0.49,
+          "pct_error": 15.77,
           "n": 52
         },
         {
           "year": 2015,
           "mae": 0.31,
-          "rmse": 0.35,
-          "bias": -0.19,
-          "pct_error": 12.81,
+          "rmse": 0.34,
+          "bias": -0.18,
+          "pct_error": 12.7,
           "n": 52
         },
         {
@@ -13824,15 +13824,15 @@
           "mae": 0.21,
           "rmse": 0.24,
           "bias": -0.12,
-          "pct_error": 10.0,
+          "pct_error": 9.88,
           "n": 52
         },
         {
           "year": 2017,
           "mae": 0.12,
           "rmse": 0.15,
-          "bias": -0.07,
-          "pct_error": 4.87,
+          "bias": -0.06,
+          "pct_error": 4.79,
           "n": 52
         },
         {
@@ -13840,55 +13840,55 @@
           "mae": 0.28,
           "rmse": 0.36,
           "bias": -0.19,
-          "pct_error": 10.25,
+          "pct_error": 10.15,
           "n": 53
         },
         {
           "year": 2019,
           "mae": 0.21,
           "rmse": 0.25,
-          "bias": -0.09,
-          "pct_error": 8.26,
+          "bias": -0.08,
+          "pct_error": 8.15,
           "n": 52
         },
         {
           "year": 2020,
           "mae": 0.3,
           "rmse": 0.36,
-          "bias": -0.06,
-          "pct_error": 13.31,
+          "bias": -0.05,
+          "pct_error": 13.29,
           "n": 52
         },
         {
           "year": 2021,
           "mae": 0.34,
-          "rmse": 0.45,
+          "rmse": 0.46,
           "bias": 0.34,
-          "pct_error": 11.3,
+          "pct_error": 11.5,
           "n": 52
         },
         {
           "year": 2022,
           "mae": 0.45,
-          "rmse": 0.59,
+          "rmse": 0.6,
           "bias": 0.31,
-          "pct_error": 11.85,
+          "pct_error": 11.92,
           "n": 52
         },
         {
           "year": 2023,
           "mae": 0.38,
           "rmse": 0.44,
-          "bias": 0.27,
-          "pct_error": 10.94,
+          "bias": 0.28,
+          "pct_error": 11.03,
           "n": 52
         },
         {
           "year": 2024,
-          "mae": 0.57,
+          "mae": 0.58,
           "rmse": 0.58,
-          "bias": 0.57,
-          "pct_error": 18.41,
+          "bias": 0.58,
+          "pct_error": 18.57,
           "n": 8
         }
       ]
@@ -13898,14 +13898,14 @@
       "n": 630,
       "date_start": "2012-01-02",
       "date_end": "2024-01-22",
-      "bias": -0.05,
+      "bias": -0.04,
       "mae": 0.34,
       "rmse": 0.46,
       "naive_rmse": 0.43,
       "r2": 0.49,
       "hit_rate": 0.53,
       "within_10pct": 0.52,
-      "within_20pct": 0.83,
+      "within_20pct": 0.82,
       "coverage_68": 0.87,
       "coverage_95": 0.98,
       "pct_above_upper1": 0.05,
@@ -13915,8 +13915,8 @@
       "monthly": [
         {
           "month": "2012-01",
-          "error": 0.05,
-          "pct_error": 1.53,
+          "error": 0.06,
+          "pct_error": 1.69,
           "pred": 3.7,
           "realized": 3.75,
           "inside_68": 1.0,
@@ -13925,7 +13925,7 @@
         {
           "month": "2012-02",
           "error": -0.25,
-          "pct_error": -6.99,
+          "pct_error": -6.84,
           "pred": 3.79,
           "realized": 3.54,
           "inside_68": 1.0,
@@ -13933,18 +13933,18 @@
         },
         {
           "month": "2012-03",
-          "error": -0.49,
-          "pct_error": -12.65,
-          "pred": 3.91,
+          "error": -0.48,
+          "pct_error": -12.51,
+          "pred": 3.9,
           "realized": 3.42,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-04",
-          "error": -0.32,
-          "pct_error": -8.23,
-          "pred": 4.0,
+          "error": -0.31,
+          "pct_error": -8.05,
+          "pred": 3.99,
           "realized": 3.68,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -13952,7 +13952,7 @@
         {
           "month": "2012-05",
           "error": 0.11,
-          "pct_error": 2.84,
+          "pct_error": 3.02,
           "pred": 3.74,
           "realized": 3.85,
           "inside_68": 1.0,
@@ -13960,35 +13960,35 @@
         },
         {
           "month": "2012-06",
-          "error": 0.34,
-          "pct_error": 9.71,
-          "pred": 3.45,
+          "error": 0.35,
+          "pct_error": 9.9,
+          "pred": 3.44,
           "realized": 3.79,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-07",
-          "error": -0.1,
-          "pct_error": -2.89,
-          "pred": 3.58,
+          "error": -0.09,
+          "pct_error": -2.69,
+          "pred": 3.57,
           "realized": 3.48,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-08",
-          "error": -0.44,
-          "pct_error": -11.66,
-          "pred": 3.75,
+          "error": -0.43,
+          "pct_error": -11.48,
+          "pred": 3.74,
           "realized": 3.31,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2012-09",
-          "error": -0.48,
-          "pct_error": -12.44,
+          "error": -0.47,
+          "pct_error": -12.26,
           "pred": 3.78,
           "realized": 3.3,
           "inside_68": 1.0,
@@ -13997,7 +13997,7 @@
         {
           "month": "2012-10",
           "error": 0.15,
-          "pct_error": 4.02,
+          "pct_error": 4.15,
           "pred": 3.46,
           "realized": 3.61,
           "inside_68": 1.0,
@@ -14005,9 +14005,9 @@
         },
         {
           "month": "2012-11",
-          "error": 0.3,
-          "pct_error": 8.79,
-          "pred": 3.41,
+          "error": 0.31,
+          "pct_error": 8.94,
+          "pred": 3.4,
           "realized": 3.71,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14015,7 +14015,7 @@
         {
           "month": "2012-12",
           "error": 0.13,
-          "pct_error": 3.89,
+          "pct_error": 4.04,
           "pred": 3.44,
           "realized": 3.57,
           "inside_68": 1.0,
@@ -14023,8 +14023,8 @@
         },
         {
           "month": "2013-01",
-          "error": 0.02,
-          "pct_error": 0.68,
+          "error": 0.03,
+          "pct_error": 0.84,
           "pred": 3.59,
           "realized": 3.61,
           "inside_68": 1.0,
@@ -14032,9 +14032,9 @@
         },
         {
           "month": "2013-02",
-          "error": 0.01,
-          "pct_error": 0.28,
-          "pred": 3.62,
+          "error": 0.02,
+          "pct_error": 0.42,
+          "pred": 3.61,
           "realized": 3.63,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14042,34 +14042,34 @@
         {
           "month": "2013-03",
           "error": 0.05,
-          "pct_error": 1.31,
-          "pred": 3.53,
+          "pct_error": 1.45,
+          "pred": 3.52,
           "realized": 3.58,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-04",
-          "error": -0.11,
-          "pct_error": -2.99,
-          "pred": 3.7,
+          "error": -0.1,
+          "pct_error": -2.79,
+          "pred": 3.69,
           "realized": 3.59,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-05",
-          "error": -0.2,
-          "pct_error": -5.53,
-          "pred": 3.76,
+          "error": -0.19,
+          "pct_error": -5.34,
+          "pred": 3.75,
           "realized": 3.56,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2013-06",
-          "error": -0.38,
-          "pct_error": -10.4,
+          "error": -0.37,
+          "pct_error": -10.21,
           "pred": 3.75,
           "realized": 3.38,
           "inside_68": 1.0,
@@ -14077,26 +14077,26 @@
         },
         {
           "month": "2013-07",
-          "error": -0.65,
-          "pct_error": -17.97,
-          "pred": 3.9,
+          "error": -0.64,
+          "pct_error": -17.78,
+          "pred": 3.89,
           "realized": 3.25,
           "inside_68": 0.6,
           "inside_95": 1.0
         },
         {
           "month": "2013-08",
-          "error": -0.7,
-          "pct_error": -19.53,
-          "pred": 3.96,
+          "error": -0.69,
+          "pct_error": -19.33,
+          "pred": 3.95,
           "realized": 3.26,
           "inside_68": 0.75,
           "inside_95": 1.0
         },
         {
           "month": "2013-09",
-          "error": -0.63,
-          "pct_error": -17.71,
+          "error": -0.62,
+          "pct_error": -17.51,
           "pred": 3.94,
           "realized": 3.32,
           "inside_68": 1.0,
@@ -14105,7 +14105,7 @@
         {
           "month": "2013-10",
           "error": -0.34,
-          "pct_error": -10.28,
+          "pct_error": -10.12,
           "pred": 3.7,
           "realized": 3.36,
           "inside_68": 1.0,
@@ -14114,7 +14114,7 @@
         {
           "month": "2013-11",
           "error": -0.04,
-          "pct_error": -1.28,
+          "pct_error": -1.12,
           "pred": 3.56,
           "realized": 3.52,
           "inside_68": 1.0,
@@ -14123,16 +14123,16 @@
         {
           "month": "2013-12",
           "error": 0.03,
-          "pct_error": 0.77,
-          "pred": 3.62,
+          "pct_error": 0.93,
+          "pred": 3.61,
           "realized": 3.64,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-01",
-          "error": 0.15,
-          "pct_error": 4.54,
+          "error": 0.16,
+          "pct_error": 4.69,
           "pred": 3.52,
           "realized": 3.67,
           "inside_68": 1.0,
@@ -14140,18 +14140,18 @@
         },
         {
           "month": "2014-02",
-          "error": 0.05,
-          "pct_error": 1.6,
-          "pred": 3.64,
+          "error": 0.06,
+          "pct_error": 1.75,
+          "pred": 3.63,
           "realized": 3.69,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-03",
-          "error": -0.03,
-          "pct_error": -0.82,
-          "pred": 3.66,
+          "error": -0.02,
+          "pct_error": -0.68,
+          "pred": 3.65,
           "realized": 3.63,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14159,8 +14159,8 @@
         {
           "month": "2014-04",
           "error": -0.38,
-          "pct_error": -10.49,
-          "pred": 3.87,
+          "pct_error": -10.3,
+          "pred": 3.86,
           "realized": 3.49,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14168,16 +14168,16 @@
         {
           "month": "2014-05",
           "error": -0.43,
-          "pct_error": -11.77,
-          "pred": 3.85,
+          "pct_error": -11.58,
+          "pred": 3.84,
           "realized": 3.42,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-06",
-          "error": -0.73,
-          "pct_error": -19.7,
+          "error": -0.72,
+          "pct_error": -19.51,
           "pred": 3.93,
           "realized": 3.21,
           "inside_68": 0.4,
@@ -14186,25 +14186,25 @@
         {
           "month": "2014-07",
           "error": -0.96,
-          "pct_error": -26.7,
-          "pred": 3.88,
+          "pct_error": -26.51,
+          "pred": 3.87,
           "realized": 2.91,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2014-08",
-          "error": -1.13,
-          "pct_error": -32.42,
+          "error": -1.12,
+          "pct_error": -32.22,
           "pred": 3.73,
           "realized": 2.6,
           "inside_68": 0.0,
-          "inside_95": 0.75
+          "inside_95": 1.0
         },
         {
           "month": "2014-09",
-          "error": -1.51,
-          "pct_error": -44.42,
+          "error": -1.5,
+          "pct_error": -44.22,
           "pred": 3.66,
           "realized": 2.15,
           "inside_68": 0.0,
@@ -14213,7 +14213,7 @@
         {
           "month": "2014-10",
           "error": -1.05,
-          "pct_error": -33.11,
+          "pct_error": -32.95,
           "pred": 3.27,
           "realized": 2.22,
           "inside_68": 0.0,
@@ -14222,16 +14222,16 @@
         {
           "month": "2014-11",
           "error": -0.64,
-          "pct_error": -21.98,
-          "pred": 3.11,
+          "pct_error": -21.81,
+          "pred": 3.1,
           "realized": 2.47,
-          "inside_68": 0.0,
+          "inside_68": 0.25,
           "inside_95": 1.0
         },
         {
           "month": "2014-12",
-          "error": -0.22,
-          "pct_error": -8.06,
+          "error": -0.21,
+          "pct_error": -7.87,
           "pred": 2.68,
           "realized": 2.46,
           "inside_68": 1.0,
@@ -14240,7 +14240,7 @@
         {
           "month": "2015-01",
           "error": 0.31,
-          "pct_error": 14.69,
+          "pct_error": 14.92,
           "pred": 2.41,
           "realized": 2.72,
           "inside_68": 1.0,
@@ -14248,17 +14248,17 @@
         },
         {
           "month": "2015-02",
-          "error": 0.26,
-          "pct_error": 11.98,
-          "pred": 2.54,
+          "error": 0.27,
+          "pct_error": 12.19,
+          "pred": 2.53,
           "realized": 2.8,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-03",
-          "error": 0.31,
-          "pct_error": 12.76,
+          "error": 0.32,
+          "pct_error": 12.96,
           "pred": 2.48,
           "realized": 2.79,
           "inside_68": 1.0,
@@ -14266,8 +14266,8 @@
         },
         {
           "month": "2015-04",
-          "error": -0.13,
-          "pct_error": -5.08,
+          "error": -0.12,
+          "pct_error": -4.81,
           "pred": 2.79,
           "realized": 2.67,
           "inside_68": 1.0,
@@ -14275,18 +14275,18 @@
         },
         {
           "month": "2015-05",
-          "error": -0.47,
-          "pct_error": -17.09,
-          "pred": 2.88,
+          "error": -0.46,
+          "pct_error": -16.85,
+          "pred": 2.87,
           "realized": 2.41,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2015-06",
-          "error": -0.56,
-          "pct_error": -19.97,
-          "pred": 2.86,
+          "error": -0.55,
+          "pct_error": -19.73,
+          "pred": 2.85,
           "realized": 2.3,
           "inside_68": 0.6,
           "inside_95": 1.0
@@ -14294,8 +14294,8 @@
         {
           "month": "2015-07",
           "error": -0.46,
-          "pct_error": -16.59,
-          "pred": 2.65,
+          "pct_error": -16.36,
+          "pred": 2.64,
           "realized": 2.18,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14303,16 +14303,16 @@
         {
           "month": "2015-08",
           "error": -0.45,
-          "pct_error": -17.33,
-          "pred": 2.5,
+          "pct_error": -17.09,
+          "pred": 2.49,
           "realized": 2.04,
           "inside_68": 0.8,
           "inside_95": 1.0
         },
         {
           "month": "2015-09",
-          "error": -0.57,
-          "pct_error": -24.0,
+          "error": -0.56,
+          "pct_error": -23.73,
           "pred": 2.51,
           "realized": 1.95,
           "inside_68": 0.5,
@@ -14320,9 +14320,9 @@
         },
         {
           "month": "2015-10",
-          "error": -0.62,
-          "pct_error": -26.94,
-          "pred": 2.38,
+          "error": -0.61,
+          "pct_error": -26.73,
+          "pred": 2.37,
           "realized": 1.76,
           "inside_68": 0.25,
           "inside_95": 1.0
@@ -14330,7 +14330,7 @@
         {
           "month": "2015-11",
           "error": -0.38,
-          "pct_error": -17.56,
+          "pct_error": -17.34,
           "pred": 2.31,
           "realized": 1.93,
           "inside_68": 0.8,
@@ -14338,8 +14338,8 @@
         },
         {
           "month": "2015-12",
-          "error": -0.04,
-          "pct_error": -1.8,
+          "error": -0.03,
+          "pct_error": -1.57,
           "pred": 2.15,
           "realized": 2.11,
           "inside_68": 1.0,
@@ -14347,8 +14347,8 @@
         },
         {
           "month": "2016-01",
-          "error": 0.21,
-          "pct_error": 10.95,
+          "error": 0.22,
+          "pct_error": 11.18,
           "pred": 2.04,
           "realized": 2.25,
           "inside_68": 1.0,
@@ -14357,7 +14357,7 @@
         {
           "month": "2016-02",
           "error": 0.3,
-          "pct_error": 17.04,
+          "pct_error": 17.3,
           "pred": 2.06,
           "realized": 2.36,
           "inside_68": 1.0,
@@ -14365,9 +14365,9 @@
         },
         {
           "month": "2016-03",
-          "error": 0.03,
-          "pct_error": 1.7,
-          "pred": 2.21,
+          "error": 0.04,
+          "pct_error": 1.93,
+          "pred": 2.2,
           "realized": 2.24,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14375,8 +14375,8 @@
         {
           "month": "2016-04",
           "error": -0.23,
-          "pct_error": -11.11,
-          "pred": 2.4,
+          "pct_error": -10.81,
+          "pred": 2.39,
           "realized": 2.16,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14384,7 +14384,7 @@
         {
           "month": "2016-05",
           "error": -0.32,
-          "pct_error": -14.18,
+          "pct_error": -13.9,
           "pred": 2.54,
           "realized": 2.22,
           "inside_68": 1.0,
@@ -14393,8 +14393,8 @@
         {
           "month": "2016-06",
           "error": -0.34,
-          "pct_error": -14.54,
-          "pred": 2.6,
+          "pct_error": -14.26,
+          "pred": 2.59,
           "realized": 2.25,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14402,7 +14402,7 @@
         {
           "month": "2016-07",
           "error": -0.33,
-          "pct_error": -14.87,
+          "pct_error": -14.58,
           "pred": 2.53,
           "realized": 2.2,
           "inside_68": 1.0,
@@ -14411,8 +14411,8 @@
         {
           "month": "2016-08",
           "error": -0.27,
-          "pct_error": -12.6,
-          "pred": 2.51,
+          "pct_error": -12.3,
+          "pred": 2.5,
           "realized": 2.23,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14420,7 +14420,7 @@
         {
           "month": "2016-09",
           "error": -0.15,
-          "pct_error": -6.83,
+          "pct_error": -6.54,
           "pred": 2.51,
           "realized": 2.36,
           "inside_68": 1.0,
@@ -14428,17 +14428,17 @@
         },
         {
           "month": "2016-10",
-          "error": -0.14,
-          "pct_error": -6.08,
-          "pred": 2.44,
+          "error": -0.13,
+          "pct_error": -5.87,
+          "pred": 2.43,
           "realized": 2.3,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2016-11",
-          "error": -0.04,
-          "pct_error": -1.72,
+          "error": -0.03,
+          "pct_error": -1.51,
           "pred": 2.36,
           "realized": 2.33,
           "inside_68": 1.0,
@@ -14447,7 +14447,7 @@
         {
           "month": "2016-12",
           "error": -0.12,
-          "pct_error": -5.5,
+          "pct_error": -5.29,
           "pred": 2.54,
           "realized": 2.42,
           "inside_68": 1.0,
@@ -14455,8 +14455,8 @@
         },
         {
           "month": "2017-01",
-          "error": -0.15,
-          "pct_error": -6.31,
+          "error": -0.14,
+          "pct_error": -6.11,
           "pred": 2.54,
           "realized": 2.39,
           "inside_68": 1.0,
@@ -14464,8 +14464,8 @@
         },
         {
           "month": "2017-02",
-          "error": -0.19,
-          "pct_error": -8.06,
+          "error": -0.18,
+          "pct_error": -7.85,
           "pred": 2.53,
           "realized": 2.35,
           "inside_68": 1.0,
@@ -14473,8 +14473,8 @@
         },
         {
           "month": "2017-03",
-          "error": -0.15,
-          "pct_error": -6.36,
+          "error": -0.14,
+          "pct_error": -6.16,
           "pred": 2.43,
           "realized": 2.29,
           "inside_68": 1.0,
@@ -14482,8 +14482,8 @@
         },
         {
           "month": "2017-04",
-          "error": -0.29,
-          "pct_error": -11.85,
+          "error": -0.28,
+          "pct_error": -11.58,
           "pred": 2.65,
           "realized": 2.37,
           "inside_68": 1.0,
@@ -14492,8 +14492,8 @@
         {
           "month": "2017-05",
           "error": 0.01,
-          "pct_error": 0.32,
-          "pred": 2.59,
+          "pct_error": 0.59,
+          "pred": 2.58,
           "realized": 2.6,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14501,25 +14501,25 @@
         {
           "month": "2017-06",
           "error": 0.02,
-          "pct_error": 0.78,
-          "pred": 2.49,
+          "pct_error": 1.05,
+          "pred": 2.48,
           "realized": 2.51,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-07",
-          "error": 0.02,
-          "pct_error": 0.89,
-          "pred": 2.53,
+          "error": 0.03,
+          "pct_error": 1.17,
+          "pred": 2.52,
           "realized": 2.55,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2017-08",
-          "error": -0.08,
-          "pct_error": -3.18,
+          "error": -0.07,
+          "pct_error": -2.91,
           "pred": 2.55,
           "realized": 2.48,
           "inside_68": 1.0,
@@ -14527,9 +14527,9 @@
         },
         {
           "month": "2017-09",
-          "error": -0.07,
-          "pct_error": -2.57,
-          "pred": 2.61,
+          "error": -0.06,
+          "pct_error": -2.33,
+          "pred": 2.6,
           "realized": 2.54,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14537,7 +14537,7 @@
         {
           "month": "2017-10",
           "error": 0.12,
-          "pct_error": 4.78,
+          "pct_error": 4.97,
           "pred": 2.47,
           "realized": 2.59,
           "inside_68": 1.0,
@@ -14546,8 +14546,8 @@
         {
           "month": "2017-11",
           "error": -0.01,
-          "pct_error": -0.53,
-          "pred": 2.61,
+          "pct_error": -0.34,
+          "pred": 2.6,
           "realized": 2.59,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14555,7 +14555,7 @@
         {
           "month": "2017-12",
           "error": 0.12,
-          "pct_error": 4.86,
+          "pct_error": 5.05,
           "pred": 2.61,
           "realized": 2.73,
           "inside_68": 1.0,
@@ -14564,7 +14564,7 @@
         {
           "month": "2018-01",
           "error": 0.15,
-          "pct_error": 5.83,
+          "pct_error": 6.02,
           "pred": 2.74,
           "realized": 2.89,
           "inside_68": 1.0,
@@ -14573,7 +14573,7 @@
         {
           "month": "2018-02",
           "error": 0.19,
-          "pct_error": 7.19,
+          "pct_error": 7.37,
           "pred": 2.7,
           "realized": 2.89,
           "inside_68": 1.0,
@@ -14581,9 +14581,9 @@
         },
         {
           "month": "2018-03",
-          "error": 0.12,
-          "pct_error": 4.75,
-          "pred": 2.73,
+          "error": 0.13,
+          "pct_error": 4.93,
+          "pred": 2.72,
           "realized": 2.85,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14591,7 +14591,7 @@
         {
           "month": "2018-04",
           "error": -0.14,
-          "pct_error": -5.21,
+          "pct_error": -4.97,
           "pred": 2.98,
           "realized": 2.84,
           "inside_68": 1.0,
@@ -14600,52 +14600,52 @@
         {
           "month": "2018-05",
           "error": -0.26,
-          "pct_error": -9.11,
-          "pred": 3.1,
+          "pct_error": -8.88,
+          "pred": 3.09,
           "realized": 2.84,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-06",
-          "error": -0.11,
-          "pct_error": -3.75,
-          "pred": 2.98,
+          "error": -0.1,
+          "pct_error": -3.53,
+          "pred": 2.97,
           "realized": 2.87,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-07",
-          "error": -0.36,
-          "pct_error": -12.68,
-          "pred": 3.04,
+          "error": -0.35,
+          "pct_error": -12.45,
+          "pred": 3.03,
           "realized": 2.68,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-08",
-          "error": -0.63,
-          "pct_error": -22.06,
-          "pred": 3.02,
+          "error": -0.62,
+          "pct_error": -21.83,
+          "pred": 3.01,
           "realized": 2.39,
           "inside_68": 0.5,
           "inside_95": 1.0
         },
         {
           "month": "2018-09",
-          "error": -0.83,
-          "pct_error": -29.24,
-          "pred": 3.08,
+          "error": -0.82,
+          "pct_error": -29.0,
+          "pred": 3.07,
           "realized": 2.25,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2018-10",
-          "error": -0.67,
-          "pct_error": -23.25,
+          "error": -0.66,
+          "pct_error": -23.08,
           "pred": 2.96,
           "realized": 2.3,
           "inside_68": 0.4,
@@ -14654,7 +14654,7 @@
         {
           "month": "2018-11",
           "error": -0.11,
-          "pct_error": -4.11,
+          "pct_error": -3.93,
           "pred": 2.63,
           "realized": 2.52,
           "inside_68": 1.0,
@@ -14662,9 +14662,9 @@
         },
         {
           "month": "2018-12",
-          "error": 0.4,
-          "pct_error": 17.17,
-          "pred": 2.4,
+          "error": 0.41,
+          "pct_error": 17.37,
+          "pred": 2.39,
           "realized": 2.8,
           "inside_68": 0.8,
           "inside_95": 1.0
@@ -14672,7 +14672,7 @@
         {
           "month": "2019-01",
           "error": 0.39,
-          "pct_error": 17.21,
+          "pct_error": 17.42,
           "pred": 2.47,
           "realized": 2.86,
           "inside_68": 1.0,
@@ -14681,16 +14681,16 @@
         {
           "month": "2019-02",
           "error": 0.15,
-          "pct_error": 6.54,
-          "pred": 2.57,
+          "pct_error": 6.75,
+          "pred": 2.56,
           "realized": 2.72,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-03",
-          "error": 0.1,
-          "pct_error": 4.14,
+          "error": 0.11,
+          "pct_error": 4.33,
           "pred": 2.64,
           "realized": 2.75,
           "inside_68": 1.0,
@@ -14698,26 +14698,26 @@
         },
         {
           "month": "2019-04",
-          "error": -0.31,
-          "pct_error": -10.86,
-          "pred": 2.95,
+          "error": -0.3,
+          "pct_error": -10.62,
+          "pred": 2.94,
           "realized": 2.64,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-05",
-          "error": -0.31,
-          "pct_error": -10.71,
-          "pred": 2.89,
+          "error": -0.3,
+          "pct_error": -10.48,
+          "pred": 2.88,
           "realized": 2.58,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-06",
-          "error": -0.07,
-          "pct_error": -2.46,
+          "error": -0.06,
+          "pct_error": -2.22,
           "pred": 2.7,
           "realized": 2.64,
           "inside_68": 1.0,
@@ -14725,17 +14725,17 @@
         },
         {
           "month": "2019-07",
-          "error": -0.2,
-          "pct_error": -7.27,
-          "pred": 2.8,
+          "error": -0.19,
+          "pct_error": -7.03,
+          "pred": 2.79,
           "realized": 2.6,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-08",
-          "error": -0.15,
-          "pct_error": -5.76,
+          "error": -0.14,
+          "pct_error": -5.51,
           "pred": 2.7,
           "realized": 2.55,
           "inside_68": 1.0,
@@ -14744,7 +14744,7 @@
         {
           "month": "2019-09",
           "error": -0.21,
-          "pct_error": -8.2,
+          "pct_error": -7.94,
           "pred": 2.76,
           "realized": 2.55,
           "inside_68": 1.0,
@@ -14753,7 +14753,7 @@
         {
           "month": "2019-10",
           "error": -0.07,
-          "pct_error": -2.68,
+          "pct_error": -2.5,
           "pred": 2.51,
           "realized": 2.44,
           "inside_68": 1.0,
@@ -14761,27 +14761,27 @@
         },
         {
           "month": "2019-11",
-          "error": -0.3,
-          "pct_error": -11.45,
-          "pred": 2.59,
+          "error": -0.29,
+          "pct_error": -11.27,
+          "pred": 2.58,
           "realized": 2.29,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2019-12",
-          "error": -0.77,
-          "pct_error": -29.99,
-          "pred": 2.64,
+          "error": -0.76,
+          "pct_error": -29.8,
+          "pred": 2.63,
           "realized": 1.87,
           "inside_68": 0.2,
           "inside_95": 1.0
         },
         {
           "month": "2020-01",
-          "error": -0.75,
-          "pct_error": -29.27,
-          "pred": 2.62,
+          "error": -0.74,
+          "pct_error": -29.08,
+          "pred": 2.61,
           "realized": 1.87,
           "inside_68": 0.25,
           "inside_95": 1.0
@@ -14789,7 +14789,7 @@
         {
           "month": "2020-02",
           "error": -0.39,
-          "pct_error": -16.03,
+          "pct_error": -15.83,
           "pred": 2.45,
           "realized": 2.06,
           "inside_68": 1.0,
@@ -14798,16 +14798,16 @@
         {
           "month": "2020-03",
           "error": 0.19,
-          "pct_error": 8.72,
-          "pred": 2.0,
+          "pct_error": 8.93,
+          "pred": 1.99,
           "realized": 2.18,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-04",
-          "error": 0.09,
-          "pct_error": 5.05,
+          "error": 0.1,
+          "pct_error": 5.39,
           "pred": 2.08,
           "realized": 2.17,
           "inside_68": 1.0,
@@ -14815,8 +14815,8 @@
         },
         {
           "month": "2020-05",
-          "error": 0.1,
-          "pct_error": 5.64,
+          "error": 0.11,
+          "pct_error": 5.97,
           "pred": 2.09,
           "realized": 2.2,
           "inside_68": 1.0,
@@ -14824,17 +14824,17 @@
         },
         {
           "month": "2020-06",
-          "error": -0.15,
-          "pct_error": -7.13,
-          "pred": 2.31,
+          "error": -0.14,
+          "pct_error": -6.83,
+          "pred": 2.3,
           "realized": 2.16,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2020-07",
-          "error": -0.27,
-          "pct_error": -12.23,
+          "error": -0.26,
+          "pct_error": -11.94,
           "pred": 2.37,
           "realized": 2.11,
           "inside_68": 1.0,
@@ -14842,9 +14842,9 @@
         },
         {
           "month": "2020-08",
-          "error": -0.24,
-          "pct_error": -11.01,
-          "pred": 2.42,
+          "error": -0.23,
+          "pct_error": -10.72,
+          "pred": 2.41,
           "realized": 2.18,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14852,8 +14852,8 @@
         {
           "month": "2020-09",
           "error": -0.01,
-          "pct_error": -0.58,
-          "pred": 2.35,
+          "pct_error": -0.29,
+          "pred": 2.34,
           "realized": 2.33,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14861,7 +14861,7 @@
         {
           "month": "2020-10",
           "error": 0.33,
-          "pct_error": 15.22,
+          "pct_error": 15.43,
           "pred": 2.17,
           "realized": 2.5,
           "inside_68": 1.0,
@@ -14869,9 +14869,9 @@
         },
         {
           "month": "2020-11",
-          "error": 0.59,
-          "pct_error": 28.19,
-          "pred": 2.22,
+          "error": 0.6,
+          "pct_error": 28.41,
+          "pred": 2.21,
           "realized": 2.81,
           "inside_68": 0.2,
           "inside_95": 1.0
@@ -14879,7 +14879,7 @@
         {
           "month": "2020-12",
           "error": 0.51,
-          "pct_error": 23.15,
+          "pct_error": 23.37,
           "pred": 2.35,
           "realized": 2.86,
           "inside_68": 1.0,
@@ -14888,25 +14888,25 @@
         {
           "month": "2021-01",
           "error": 0.53,
-          "pct_error": 22.69,
-          "pred": 2.45,
+          "pct_error": 22.9,
+          "pred": 2.44,
           "realized": 2.97,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-02",
-          "error": 0.44,
-          "pct_error": 17.78,
-          "pred": 2.61,
+          "error": 0.45,
+          "pct_error": 17.98,
+          "pred": 2.6,
           "realized": 3.05,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-03",
-          "error": 0.4,
-          "pct_error": 14.35,
+          "error": 0.41,
+          "pct_error": 14.52,
           "pred": 2.72,
           "realized": 3.13,
           "inside_68": 1.0,
@@ -14914,8 +14914,8 @@
         },
         {
           "month": "2021-04",
-          "error": 0.3,
-          "pct_error": 10.44,
+          "error": 0.31,
+          "pct_error": 10.67,
           "pred": 2.86,
           "realized": 3.16,
           "inside_68": 1.0,
@@ -14924,7 +14924,7 @@
         {
           "month": "2021-05",
           "error": 0.2,
-          "pct_error": 6.57,
+          "pct_error": 6.79,
           "pred": 2.97,
           "realized": 3.17,
           "inside_68": 1.0,
@@ -14932,18 +14932,18 @@
         },
         {
           "month": "2021-06",
-          "error": 0.19,
-          "pct_error": 6.25,
-          "pred": 3.1,
+          "error": 0.2,
+          "pct_error": 6.46,
+          "pred": 3.09,
           "realized": 3.29,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2021-07",
-          "error": 0.3,
-          "pct_error": 9.59,
-          "pred": 3.1,
+          "error": 0.31,
+          "pct_error": 9.81,
+          "pred": 3.09,
           "realized": 3.4,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14951,7 +14951,7 @@
         {
           "month": "2021-08",
           "error": 0.3,
-          "pct_error": 9.41,
+          "pct_error": 9.62,
           "pred": 3.02,
           "realized": 3.32,
           "inside_68": 1.0,
@@ -14960,7 +14960,7 @@
         {
           "month": "2021-09",
           "error": 0.19,
-          "pct_error": 5.93,
+          "pct_error": 6.14,
           "pred": 3.11,
           "realized": 3.3,
           "inside_68": 1.0,
@@ -14969,8 +14969,8 @@
         {
           "month": "2021-10",
           "error": 0.31,
-          "pct_error": 9.37,
-          "pred": 3.15,
+          "pct_error": 9.52,
+          "pred": 3.14,
           "realized": 3.46,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -14978,7 +14978,7 @@
         {
           "month": "2021-11",
           "error": 1.03,
-          "pct_error": 30.23,
+          "pct_error": 30.38,
           "pred": 3.07,
           "realized": 4.1,
           "inside_68": 0.2,
@@ -14986,17 +14986,17 @@
         },
         {
           "month": "2021-12",
-          "error": 1.17,
-          "pct_error": 35.41,
-          "pred": 2.94,
+          "error": 1.18,
+          "pct_error": 35.56,
+          "pred": 2.93,
           "realized": 4.11,
           "inside_68": 0.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-01",
-          "error": 1.27,
-          "pct_error": 38.37,
+          "error": 1.28,
+          "pct_error": 38.52,
           "pred": 3.17,
           "realized": 4.44,
           "inside_68": 0.0,
@@ -15005,25 +15005,25 @@
         {
           "month": "2022-02",
           "error": 1.54,
-          "pct_error": 43.79,
-          "pred": 3.39,
+          "pct_error": 43.94,
+          "pred": 3.38,
           "realized": 4.93,
           "inside_68": 0.0,
           "inside_95": 0.25
         },
         {
           "month": "2022-03",
-          "error": 0.83,
-          "pct_error": 19.66,
-          "pred": 3.73,
+          "error": 0.84,
+          "pct_error": 19.78,
+          "pred": 3.72,
           "realized": 4.56,
           "inside_68": 0.5,
           "inside_95": 1.0
         },
         {
           "month": "2022-04",
-          "error": 0.19,
-          "pct_error": 4.56,
+          "error": 0.2,
+          "pct_error": 4.73,
           "pred": 3.82,
           "realized": 4.01,
           "inside_68": 1.0,
@@ -15031,27 +15031,27 @@
         },
         {
           "month": "2022-05",
-          "error": -0.21,
-          "pct_error": -4.62,
-          "pred": 3.94,
+          "error": -0.2,
+          "pct_error": -4.46,
+          "pred": 3.93,
           "realized": 3.73,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-06",
-          "error": -0.22,
-          "pct_error": -4.39,
-          "pred": 4.05,
+          "error": -0.21,
+          "pct_error": -4.25,
+          "pred": 4.04,
           "realized": 3.83,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-07",
-          "error": -0.01,
-          "pct_error": -0.15,
-          "pred": 3.75,
+          "error": -0.0,
+          "pct_error": 0.0,
+          "pred": 3.74,
           "realized": 3.74,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -15059,8 +15059,8 @@
         {
           "month": "2022-08",
           "error": -0.34,
-          "pct_error": -8.76,
-          "pred": 3.62,
+          "pct_error": -8.59,
+          "pred": 3.61,
           "realized": 3.27,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -15068,7 +15068,7 @@
         {
           "month": "2022-09",
           "error": -0.12,
-          "pct_error": -3.31,
+          "pct_error": -3.13,
           "pred": 3.42,
           "realized": 3.3,
           "inside_68": 1.0,
@@ -15077,7 +15077,7 @@
         {
           "month": "2022-10",
           "error": 0.16,
-          "pct_error": 4.14,
+          "pct_error": 4.27,
           "pred": 3.25,
           "realized": 3.41,
           "inside_68": 1.0,
@@ -15085,17 +15085,17 @@
         },
         {
           "month": "2022-11",
-          "error": 0.18,
-          "pct_error": 5.02,
-          "pred": 3.24,
+          "error": 0.19,
+          "pct_error": 5.16,
+          "pred": 3.23,
           "realized": 3.42,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2022-12",
-          "error": 0.51,
-          "pct_error": 15.99,
+          "error": 0.52,
+          "pct_error": 16.15,
           "pred": 3.09,
           "realized": 3.6,
           "inside_68": 1.0,
@@ -15104,8 +15104,8 @@
         {
           "month": "2023-01",
           "error": 0.39,
-          "pct_error": 11.65,
-          "pred": 3.17,
+          "pct_error": 11.8,
+          "pred": 3.16,
           "realized": 3.55,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -15113,7 +15113,7 @@
         {
           "month": "2023-02",
           "error": 0.47,
-          "pct_error": 13.8,
+          "pct_error": 13.94,
           "pred": 3.1,
           "realized": 3.57,
           "inside_68": 1.0,
@@ -15122,8 +15122,8 @@
         {
           "month": "2023-03",
           "error": 0.53,
-          "pct_error": 15.43,
-          "pred": 3.03,
+          "pct_error": 15.58,
+          "pred": 3.02,
           "realized": 3.56,
           "inside_68": 0.75,
           "inside_95": 1.0
@@ -15131,8 +15131,8 @@
         {
           "month": "2023-04",
           "error": 0.49,
-          "pct_error": 13.49,
-          "pred": 3.34,
+          "pct_error": 13.68,
+          "pred": 3.33,
           "realized": 3.83,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -15140,44 +15140,44 @@
         {
           "month": "2023-05",
           "error": 0.67,
-          "pct_error": 18.73,
-          "pred": 3.17,
+          "pct_error": 18.92,
+          "pred": 3.16,
           "realized": 3.83,
           "inside_68": 0.4,
           "inside_95": 1.0
         },
         {
           "month": "2023-06",
-          "error": 0.54,
-          "pct_error": 15.14,
-          "pred": 3.11,
+          "error": 0.55,
+          "pct_error": 15.33,
+          "pred": 3.1,
           "realized": 3.65,
           "inside_68": 0.5,
           "inside_95": 1.0
         },
         {
           "month": "2023-07",
-          "error": 0.12,
-          "pct_error": 3.48,
-          "pred": 3.23,
+          "error": 0.13,
+          "pct_error": 3.66,
+          "pred": 3.22,
           "realized": 3.35,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-08",
-          "error": -0.23,
-          "pct_error": -5.87,
-          "pred": 3.36,
+          "error": -0.22,
+          "pct_error": -5.69,
+          "pred": 3.35,
           "realized": 3.13,
           "inside_68": 1.0,
           "inside_95": 1.0
         },
         {
           "month": "2023-09",
-          "error": -0.43,
-          "pct_error": -11.19,
-          "pred": 3.5,
+          "error": -0.42,
+          "pct_error": -11.02,
+          "pred": 3.49,
           "realized": 3.07,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -15185,7 +15185,7 @@
         {
           "month": "2023-10",
           "error": -0.05,
-          "pct_error": -1.43,
+          "pct_error": -1.29,
           "pred": 3.24,
           "realized": 3.19,
           "inside_68": 1.0,
@@ -15193,8 +15193,8 @@
         },
         {
           "month": "2023-11",
-          "error": 0.3,
-          "pct_error": 9.14,
+          "error": 0.31,
+          "pct_error": 9.29,
           "pred": 3.12,
           "realized": 3.43,
           "inside_68": 1.0,
@@ -15202,9 +15202,9 @@
         },
         {
           "month": "2023-12",
-          "error": 0.59,
-          "pct_error": 18.9,
-          "pred": 3.01,
+          "error": 0.6,
+          "pct_error": 19.06,
+          "pred": 3.0,
           "realized": 3.6,
           "inside_68": 1.0,
           "inside_95": 1.0
@@ -15212,8 +15212,8 @@
         {
           "month": "2024-01",
           "error": 0.63,
-          "pct_error": 20.39,
-          "pred": 3.0,
+          "pct_error": 20.55,
+          "pred": 2.99,
           "realized": 3.62,
           "inside_68": 0.5,
           "inside_95": 1.0
@@ -15224,56 +15224,56 @@
           "year": 2012,
           "mae": 0.26,
           "rmse": 0.31,
-          "bias": -0.08,
-          "pct_error": 7.14,
+          "bias": -0.07,
+          "pct_error": 7.13,
           "n": 53
         },
         {
           "year": 2013,
           "mae": 0.27,
-          "rmse": 0.38,
+          "rmse": 0.37,
           "bias": -0.25,
-          "pct_error": 7.66,
+          "pct_error": 7.57,
           "n": 52
         },
         {
           "year": 2014,
           "mae": 0.61,
           "rmse": 0.77,
-          "bias": -0.58,
-          "pct_error": 18.08,
+          "bias": -0.57,
+          "pct_error": 17.97,
           "n": 52
         },
         {
           "year": 2015,
-          "mae": 0.39,
+          "mae": 0.38,
           "rmse": 0.42,
-          "bias": -0.24,
-          "pct_error": 15.69,
+          "bias": -0.23,
+          "pct_error": 15.58,
           "n": 52
         },
         {
           "year": 2016,
           "mae": 0.21,
           "rmse": 0.24,
-          "bias": -0.12,
-          "pct_error": 10.09,
+          "bias": -0.11,
+          "pct_error": 9.95,
           "n": 52
         },
         {
           "year": 2017,
           "mae": 0.11,
           "rmse": 0.14,
-          "bias": -0.05,
-          "pct_error": 4.74,
+          "bias": -0.04,
+          "pct_error": 4.68,
           "n": 52
         },
         {
           "year": 2018,
           "mae": 0.34,
-          "rmse": 0.42,
+          "rmse": 0.41,
           "bias": -0.18,
-          "pct_error": 12.33,
+          "pct_error": 12.26,
           "n": 53
         },
         {
@@ -15281,7 +15281,7 @@
           "mae": 0.26,
           "rmse": 0.33,
           "bias": -0.16,
-          "pct_error": 10.1,
+          "pct_error": 9.98,
           "n": 52
         },
         {
@@ -15289,7 +15289,7 @@
           "mae": 0.31,
           "rmse": 0.38,
           "bias": 0.01,
-          "pct_error": 14.05,
+          "pct_error": 14.04,
           "n": 52
         },
         {
@@ -15297,23 +15297,23 @@
           "mae": 0.45,
           "rmse": 0.56,
           "bias": 0.45,
-          "pct_error": 14.86,
+          "pct_error": 15.05,
           "n": 52
         },
         {
           "year": 2022,
           "mae": 0.48,
-          "rmse": 0.67,
+          "rmse": 0.68,
           "bias": 0.31,
-          "pct_error": 13.16,
+          "pct_error": 13.19,
           "n": 52
         },
         {
           "year": 2023,
           "mae": 0.4,
           "rmse": 0.45,
-          "bias": 0.28,
-          "pct_error": 11.55,
+          "bias": 0.29,
+          "pct_error": 11.63,
           "n": 52
         },
         {
@@ -15321,7 +15321,7 @@
           "mae": 0.63,
           "rmse": 0.63,
           "bias": 0.63,
-          "pct_error": 20.39,
+          "pct_error": 20.55,
           "n": 4
         }
       ]
